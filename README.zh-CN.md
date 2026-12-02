@@ -1,8 +1,77 @@
 # 跨仿真平台的 SmolVLA 混合控制评测
 
-[English](README.md) · [复现步骤](reproduce/README.md) · [逐局数据](results/episodes.csv) · [视频与日志下载](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0)
+[English](README.md) · [任务与闭环录像](#任务与闭环录像) · [复现步骤](reproduce/README.md) · [逐局数据](results/episodes.csv) · [视频与日志下载](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0)
 
 本研究在 RoboTwin、ManiSkill、VLABench 和自建 MuJoCo 场景中评测 SmolVLA、RGB 定位与逆运动学（IK）组成的混合控制器。六项桌面操作各运行 50 局，每局记录环境成功判定、控制步数、动作来源和仿真视频。RGB 排序另用相同的 50 组方块初态进行 RoboTwin–MuJoCo 配对比较。
+
+## 任务与闭环录像
+
+每组时序图从一次混合控制器闭环仿真中抽取关键帧。各子图标注原评测的控制步数。MP4 视频保留从场景重置到回合终止的全过程。[抽帧脚本](analysis/plot_rollout_frames.py) · [逐局索引](results/episodes.csv)
+
+### RoboTwin 双臂叠块
+
+将红色方块放作底座，再把绿色方块叠到红块上。RoboTwin 要求两块中心在两个水平方向的偏差均小于 2.5 cm，绿色方块中心比红色高 5 cm，高度误差小于 1.2 cm，同时两只夹爪张开。
+
+![RoboTwin 叠块过程，包含放置红色底块和堆叠绿色方块的画面](media/frames/stack-blocks-two.png)
+
+**种子 110000 · 第 201 步成功。** [完整视频（MP4）](media/videos/stack-blocks-two.mp4)
+
+### RoboTwin 按大小排序
+
+将三块颜色随机的方块按大、中、小从左到右排成一行。RoboTwin 要求顺序正确，每对相邻方块的中心沿行间距小于 13 cm，垂直于行方向的偏差小于 3 cm，同时两只夹爪张开。
+
+![RoboTwin 双臂按大小排列三个方块的各阶段画面](media/frames/blocks-ranking-size.png)
+
+**种子 110040 · 第 294 步成功。** [完整视频（MP4）](media/videos/blocks-ranking-size.mp4)
+
+### ManiSkill 靶区叠块
+
+右臂将绿色方块搬到红白靶区，左臂将蓝色方块叠到绿块上。原生判定要求绿块中心距靶区中心小于 6 cm，蓝块满足堆叠位置容差，且两个方块都已释放。
+
+![ManiSkill 靶区叠块过程，包含搬运绿色底块及堆叠蓝色方块的画面](media/frames/two-robot-stack-cube.png)
+
+**种子 100100 · 第 89 步成功。** F 图右下角为左腕相机拍摄的叠块近景。[完整视频（MP4）](media/videos/two-robot-stack-cube.mp4)
+
+### ManiSkill 双臂接力
+
+左臂将红色方块搬到桌面交接区，右臂重新抓取并抬到空中目标。ManiSkill 要求方块中心距目标不超过 2.5 cm，且右臂各关节的速度绝对值均不超过 0.2 rad/s。回合结束时右夹爪可以继续持块。
+
+![ManiSkill 接力过程，左臂搬运红块，右臂重新抓取并抬向空中目标](media/frames/two-robot-pick-cube.png)
+
+**种子 100100 · 第 81 步成功。** F 图右下角为右腕相机拍摄的持块近景。[完整视频（MP4）](media/videos/two-robot-pick-cube.mp4)
+
+### VLABench 选水果
+
+单台 Franka 根据语言指令，从干扰物中选出指定水果并移入目标盘。VLABench 对水果的参考位置进行容纳判定，夹爪张开前也可能达到成功条件。
+
+![VLABench 的 Franka 抓取香蕉，将其移到盘子上方，直至达到容纳条件](media/frames/select-fruit.png)
+
+**场景 00 · 种子 42000 · 香蕉 · 第 98 步成功。** [完整视频（MP4）](media/videos/select-fruit.mp4)
+
+<details>
+<summary>展开选梨和选橙子的失败时序图</summary>
+
+两张拼接图分别展示一局选梨和选橙子的失败过程，每张包含 12 个控制时刻的三路相机画面。两局均在第 500 步结束，未达到环境的容纳条件。
+
+![VLABench 选梨失败的三相机时序图，从重置到第 500 步](media/frames/select-fruit-pear-failure.jpg)
+
+**场景 03 · 种子 42003 · 梨 · 第 500 步达到步数上限。** [完整视频（MP4）](media/videos/select-fruit-pear-failure.mp4)
+
+![VLABench 选橙子失败的三相机时序图，从重置到第 500 步](media/frames/select-fruit-orange-failure.jpg)
+
+**场景 04 · 种子 42004 · 橙子 · 第 500 步达到步数上限。** [完整视频（MP4）](media/videos/select-fruit-orange-failure.mp4)
+
+</details>
+
+### MuJoCo 红绿蓝排序
+
+将红、绿、蓝三个方块依次从左向右排成一行。自建场景沿用 RoboTwin 的判定条件。方块顺序正确，每对相邻块的中心沿行间距小于 13 cm，垂直于行方向的偏差小于 3 cm，两只夹爪张开。配对的 RoboTwin 回合使用相同的方块中心坐标、尺寸和偏航角。
+
+![MuJoCo 双臂把红绿蓝三个方块排成一行的各阶段画面](media/frames/blocks-ranking-rgb.png)
+
+**种子 100000 · MuJoCo 第 299 步成功 · RoboTwin 第 296 步成功。** [MuJoCo 视频（MP4）](media/videos/blocks-ranking-rgb.mp4) · [配对的 RoboTwin 视频（MP4）](media/videos/blocks-ranking-rgb-robotwin.mp4)
+
+## 评测结果
 
 ![六项任务成功率及 95% Wilson 区间](figures/task_success.png)
 

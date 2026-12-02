@@ -1,8 +1,75 @@
 # Hybrid SmolVLA Control Across Robot Simulators
 
-[中文版](README.zh-CN.md) · [Reproduction](reproduce/README.md) · [Data](results/episodes.csv) · [Release artifacts](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0)
+[中文版](README.zh-CN.md) · [Task rollouts](#task-rollouts) · [Reproduction](reproduce/README.md) · [Data](results/episodes.csv) · [Release artifacts](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0)
 
 We evaluate a hybrid controller that combines **SmolVLA, calibrated RGB localization, and inverse kinematics (IK)** on six tabletop manipulation tasks. The study comprises 300 closed-loop trials across RoboTwin, ManiSkill, VLABench, and a custom MuJoCo environment. A matched set of 50 RGB block-ranking layouts supports a RoboTwin–MuJoCo sim-to-sim comparison. Each trial records its terminal score, control steps, action sources, and rollout video.
+
+## Task rollouts
+
+Each sequence shows selected frames from a recorded closed-loop trial of the hybrid controller. Panel labels give the control step in the source episode. The MP4s show each episode from reset to termination. [Frame extraction script](analysis/plot_rollout_frames.py) · [Episode index](results/episodes.csv)
+
+### RoboTwin Stack Blocks Two
+
+Place the red cube as a base and stack the green cube on top. RoboTwin requires less than 2.5 cm of center offset along each horizontal axis and a vertical offset of 5 cm with an error below 1.2 cm. Both grippers must be open.
+
+![Selected frames of red cube placement and green cube stacking in RoboTwin](media/frames/stack-blocks-two.png)
+
+**Seed 110000 · Success at step 201.** [Full video (MP4)](media/videos/stack-blocks-two.mp4)
+
+### RoboTwin Blocks Ranking Size
+
+Arrange three randomly colored cubes from largest to smallest, left to right. RoboTwin requires the correct order, less than 13 cm between adjacent centers along the row, less than 3 cm of transverse separation for each adjacent pair, and both grippers open.
+
+![Selected frames of the arms sorting three cubes by size in RoboTwin](media/frames/blocks-ranking-size.png)
+
+**Seed 110040 · Success at step 294.** [Full video (MP4)](media/videos/blocks-ranking-size.mp4)
+
+### ManiSkill TwoRobotStackCube-v1
+
+The right arm places the green cube on the red-and-white target. The left arm stacks the blue cube on the green cube. The native predicate requires the base center to be less than 6 cm from the target center, the blue cube to satisfy the stacking tolerances, and both cubes to be released.
+
+![Selected frames of the green base cube moving into the marked target and the blue cube stacked on it in ManiSkill](media/frames/two-robot-stack-cube.png)
+
+**Seed 100100 · Success at step 89.** Panel F includes a left wrist camera inset of the stack. [Full video (MP4)](media/videos/two-robot-stack-cube.mp4)
+
+### ManiSkill TwoRobotPickCube-v1
+
+The left arm moves the red cube to a shared tabletop area. The right arm re-grasps it and lifts it to an airborne goal. ManiSkill requires the cube center to be within 2.5 cm of the goal while the right arm's joint speeds are at most 0.2 rad/s. The right gripper can still hold the cube at termination.
+
+![Selected frames of the left arm relocating the red cube and the right arm lifting it to the airborne goal in ManiSkill](media/frames/two-robot-pick-cube.png)
+
+**Seed 100100 · Success at step 81.** Panel F includes a right wrist camera inset of the held cube. [Full video (MP4)](media/videos/two-robot-pick-cube.mp4)
+
+### VLABench Select Fruit
+
+A single Franka must pick the fruit named in the instruction from among distractors and move it into the designated plate. The native containment test evaluates the fruit reference position and can pass before the gripper opens.
+
+![Selected frames of a Franka lifting a banana and moving it over the plate until the containment criterion is met](media/frames/select-fruit.png)
+
+**Case 00 · Seed 42000 · Banana · Success at step 98.** [Full video (MP4)](media/videos/select-fruit.mp4)
+
+<details>
+<summary>Pear and orange failure sequences</summary>
+
+Each sequence shows all three camera views at 12 control steps. Both trials reached the 500-step limit without satisfying the native containment test.
+
+![Three-camera sequence from the failed pear trial, from reset to step 500](media/frames/select-fruit-pear-failure.jpg)
+
+**Case 03 · Seed 42003 · Pear · Step limit at 500.** [Full video (MP4)](media/videos/select-fruit-pear-failure.mp4)
+
+![Three-camera sequence from the failed orange trial, from reset to step 500](media/frames/select-fruit-orange-failure.jpg)
+
+**Case 04 · Seed 42004 · Orange · Step limit at 500.** [Full video (MP4)](media/videos/select-fruit-orange-failure.mp4)
+
+</details>
+
+### MuJoCo Blocks Ranking RGB
+
+Arrange the cubes from left to right in red, green, and blue order. The custom scene uses the RoboTwin success predicate, which requires the correct order, adjacent gaps along the row under 13 cm, transverse gaps under 3 cm, and both grippers open. The paired RoboTwin episode starts with the same block centers, sizes, and yaw angles.
+
+![Selected frames of the arms arranging three cubes in red, green, and blue order in MuJoCo](media/frames/blocks-ranking-rgb.png)
+
+**Seed 100000 · MuJoCo success at step 299 · RoboTwin success at step 296.** [MuJoCo video (MP4)](media/videos/blocks-ranking-rgb.mp4) · [Matched RoboTwin video (MP4)](media/videos/blocks-ranking-rgb-robotwin.mp4)
 
 ## Results
 

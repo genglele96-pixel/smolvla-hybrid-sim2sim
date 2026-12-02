@@ -10,4 +10,5 @@ __pycache__/
 /release-assets/
 *.safetensors
 *.mp4
+!/media/videos/*.mp4
 *.zip
