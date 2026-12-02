@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this release when using the reported results or study code."
+type: software
+title: "Hybrid SmolVLA Control Across Robot Simulators"
+authors:
+  - name: genglele96-pixel
+version: 1.0.0
+date-released: 2026-12-02
+url: https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim
+repository-code: https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim
+license: MIT

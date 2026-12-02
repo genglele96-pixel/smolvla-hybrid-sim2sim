@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/_checkpoints/
+/checkpoints/
+/rollouts/
+/runs/
+/release-assets/
+*.safetensors
+*.mp4
+*.zip

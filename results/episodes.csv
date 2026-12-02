@@ -1,0 +1,301 @@
+framework,task,seed,success,steps,smolvla_steps,assisted_steps,instruction,failure_reasons,paired_robotwin_success,video,action_log
+RoboTwin,stack_blocks_two,110000,1,201,128,73,stack green on red,,,robotwin/stack_blocks_two/110000_1/stack_blocks_two_110000_success.mp4,robotwin/stack_blocks_two/110000_1/actions.jsonl
+RoboTwin,stack_blocks_two,110001,1,196,128,68,stack green on red,,,robotwin/stack_blocks_two/110001_1/stack_blocks_two_110001_success.mp4,robotwin/stack_blocks_two/110001_1/actions.jsonl
+RoboTwin,stack_blocks_two,110002,1,290,192,98,stack green on red,,,robotwin/stack_blocks_two/110002_1/stack_blocks_two_110002_success.mp4,robotwin/stack_blocks_two/110002_1/actions.jsonl
+RoboTwin,stack_blocks_two,110003,1,503,320,183,stack green on red,,,robotwin/stack_blocks_two/110003_1/stack_blocks_two_110003_success.mp4,robotwin/stack_blocks_two/110003_1/actions.jsonl
+RoboTwin,stack_blocks_two,110004,1,195,128,67,stack green on red,,,robotwin/stack_blocks_two/110004_1/stack_blocks_two_110004_success.mp4,robotwin/stack_blocks_two/110004_1/actions.jsonl
+RoboTwin,stack_blocks_two,110005,0,800,512,288,stack green on red,stack_xy|stack_height,,robotwin/stack_blocks_two/110005_1/stack_blocks_two_110005_failure.mp4,robotwin/stack_blocks_two/110005_1/actions.jsonl
+RoboTwin,stack_blocks_two,110006,1,408,256,152,stack green on red,,,robotwin/stack_blocks_two/110006_1/stack_blocks_two_110006_success.mp4,robotwin/stack_blocks_two/110006_1/actions.jsonl
+RoboTwin,stack_blocks_two,110007,1,198,128,70,stack green on red,,,robotwin/stack_blocks_two/110007_1/stack_blocks_two_110007_success.mp4,robotwin/stack_blocks_two/110007_1/actions.jsonl
+RoboTwin,stack_blocks_two,110008,1,412,256,156,stack green on red,,,robotwin/stack_blocks_two/110008_1/stack_blocks_two_110008_success.mp4,robotwin/stack_blocks_two/110008_1/actions.jsonl
+RoboTwin,stack_blocks_two,110009,1,295,192,103,stack green on red,,,robotwin/stack_blocks_two/110009_1/stack_blocks_two_110009_success.mp4,robotwin/stack_blocks_two/110009_1/actions.jsonl
+RoboTwin,stack_blocks_two,110010,1,614,384,230,stack green on red,,,robotwin/stack_blocks_two/110010_1/stack_blocks_two_110010_success.mp4,robotwin/stack_blocks_two/110010_1/actions.jsonl
+RoboTwin,stack_blocks_two,110011,1,196,128,68,stack green on red,,,robotwin/stack_blocks_two/110011_1/stack_blocks_two_110011_success.mp4,robotwin/stack_blocks_two/110011_1/actions.jsonl
+RoboTwin,stack_blocks_two,110012,1,198,128,70,stack green on red,,,robotwin/stack_blocks_two/110012_1/stack_blocks_two_110012_success.mp4,robotwin/stack_blocks_two/110012_1/actions.jsonl
+RoboTwin,stack_blocks_two,110013,1,196,128,68,stack green on red,,,robotwin/stack_blocks_two/110013_1/stack_blocks_two_110013_success.mp4,robotwin/stack_blocks_two/110013_1/actions.jsonl
+RoboTwin,stack_blocks_two,110014,1,517,320,197,stack green on red,,,robotwin/stack_blocks_two/110014_1/stack_blocks_two_110014_success.mp4,robotwin/stack_blocks_two/110014_1/actions.jsonl
+RoboTwin,stack_blocks_two,110015,1,203,128,75,stack green on red,,,robotwin/stack_blocks_two/110015_1/stack_blocks_two_110015_success.mp4,robotwin/stack_blocks_two/110015_1/actions.jsonl
+RoboTwin,stack_blocks_two,110016,1,203,128,75,stack green on red,,,robotwin/stack_blocks_two/110016_1/stack_blocks_two_110016_success.mp4,robotwin/stack_blocks_two/110016_1/actions.jsonl
+RoboTwin,stack_blocks_two,110017,1,195,128,67,stack green on red,,,robotwin/stack_blocks_two/110017_1/stack_blocks_two_110017_success.mp4,robotwin/stack_blocks_two/110017_1/actions.jsonl
+RoboTwin,stack_blocks_two,110018,1,202,128,74,stack green on red,,,robotwin/stack_blocks_two/110018_1/stack_blocks_two_110018_success.mp4,robotwin/stack_blocks_two/110018_1/actions.jsonl
+RoboTwin,stack_blocks_two,110019,1,294,192,102,stack green on red,,,robotwin/stack_blocks_two/110019_1/stack_blocks_two_110019_success.mp4,robotwin/stack_blocks_two/110019_1/actions.jsonl
+RoboTwin,stack_blocks_two,110020,1,509,320,189,stack green on red,,,robotwin/stack_blocks_two/110020_1/stack_blocks_two_110020_success.mp4,robotwin/stack_blocks_two/110020_1/actions.jsonl
+RoboTwin,stack_blocks_two,110021,1,199,128,71,stack green on red,,,robotwin/stack_blocks_two/110021_1/stack_blocks_two_110021_success.mp4,robotwin/stack_blocks_two/110021_1/actions.jsonl
+RoboTwin,stack_blocks_two,110022,1,199,128,71,stack green on red,,,robotwin/stack_blocks_two/110022_1/stack_blocks_two_110022_success.mp4,robotwin/stack_blocks_two/110022_1/actions.jsonl
+RoboTwin,stack_blocks_two,110023,1,198,128,70,stack green on red,,,robotwin/stack_blocks_two/110023_1/stack_blocks_two_110023_success.mp4,robotwin/stack_blocks_two/110023_1/actions.jsonl
+RoboTwin,stack_blocks_two,110024,1,413,256,157,stack green on red,,,robotwin/stack_blocks_two/110024_1/stack_blocks_two_110024_success.mp4,robotwin/stack_blocks_two/110024_1/actions.jsonl
+RoboTwin,stack_blocks_two,110025,1,515,320,195,stack green on red,,,robotwin/stack_blocks_two/110025_1/stack_blocks_two_110025_success.mp4,robotwin/stack_blocks_two/110025_1/actions.jsonl
+RoboTwin,stack_blocks_two,110026,1,195,128,67,stack green on red,,,robotwin/stack_blocks_two/110026_1/stack_blocks_two_110026_success.mp4,robotwin/stack_blocks_two/110026_1/actions.jsonl
+RoboTwin,stack_blocks_two,110027,1,200,128,72,stack green on red,,,robotwin/stack_blocks_two/110027_1/stack_blocks_two_110027_success.mp4,robotwin/stack_blocks_two/110027_1/actions.jsonl
+RoboTwin,stack_blocks_two,110028,1,198,128,70,stack green on red,,,robotwin/stack_blocks_two/110028_1/stack_blocks_two_110028_success.mp4,robotwin/stack_blocks_two/110028_1/actions.jsonl
+RoboTwin,stack_blocks_two,110029,1,292,192,100,stack green on red,,,robotwin/stack_blocks_two/110029_1/stack_blocks_two_110029_success.mp4,robotwin/stack_blocks_two/110029_1/actions.jsonl
+RoboTwin,stack_blocks_two,110030,1,512,320,192,stack green on red,,,robotwin/stack_blocks_two/110030_1/stack_blocks_two_110030_success.mp4,robotwin/stack_blocks_two/110030_1/actions.jsonl
+RoboTwin,stack_blocks_two,110031,1,202,128,74,stack green on red,,,robotwin/stack_blocks_two/110031_1/stack_blocks_two_110031_success.mp4,robotwin/stack_blocks_two/110031_1/actions.jsonl
+RoboTwin,stack_blocks_two,110032,1,199,128,71,stack green on red,,,robotwin/stack_blocks_two/110032_1/stack_blocks_two_110032_success.mp4,robotwin/stack_blocks_two/110032_1/actions.jsonl
+RoboTwin,stack_blocks_two,110033,1,524,320,204,stack green on red,,,robotwin/stack_blocks_two/110033_1/stack_blocks_two_110033_success.mp4,robotwin/stack_blocks_two/110033_1/actions.jsonl
+RoboTwin,stack_blocks_two,110034,1,197,128,69,stack green on red,,,robotwin/stack_blocks_two/110034_1/stack_blocks_two_110034_success.mp4,robotwin/stack_blocks_two/110034_1/actions.jsonl
+RoboTwin,stack_blocks_two,110035,1,298,192,106,stack green on red,,,robotwin/stack_blocks_two/110035_1/stack_blocks_two_110035_success.mp4,robotwin/stack_blocks_two/110035_1/actions.jsonl
+RoboTwin,stack_blocks_two,110036,1,301,192,109,stack green on red,,,robotwin/stack_blocks_two/110036_1/stack_blocks_two_110036_success.mp4,robotwin/stack_blocks_two/110036_1/actions.jsonl
+RoboTwin,stack_blocks_two,110037,1,401,256,145,stack green on red,,,robotwin/stack_blocks_two/110037_1/stack_blocks_two_110037_success.mp4,robotwin/stack_blocks_two/110037_1/actions.jsonl
+RoboTwin,stack_blocks_two,110038,1,201,128,73,stack green on red,,,robotwin/stack_blocks_two/110038_1/stack_blocks_two_110038_success.mp4,robotwin/stack_blocks_two/110038_1/actions.jsonl
+RoboTwin,stack_blocks_two,110039,1,399,256,143,stack green on red,,,robotwin/stack_blocks_two/110039_1/stack_blocks_two_110039_success.mp4,robotwin/stack_blocks_two/110039_1/actions.jsonl
+RoboTwin,stack_blocks_two,110040,1,502,320,182,stack green on red,,,robotwin/stack_blocks_two/110040_1/stack_blocks_two_110040_success.mp4,robotwin/stack_blocks_two/110040_1/actions.jsonl
+RoboTwin,stack_blocks_two,110041,1,530,320,210,stack green on red,,,robotwin/stack_blocks_two/110041_1/stack_blocks_two_110041_success.mp4,robotwin/stack_blocks_two/110041_1/actions.jsonl
+RoboTwin,stack_blocks_two,110042,1,528,320,208,stack green on red,,,robotwin/stack_blocks_two/110042_1/stack_blocks_two_110042_success.mp4,robotwin/stack_blocks_two/110042_1/actions.jsonl
+RoboTwin,stack_blocks_two,110043,1,196,128,68,stack green on red,,,robotwin/stack_blocks_two/110043_1/stack_blocks_two_110043_success.mp4,robotwin/stack_blocks_two/110043_1/actions.jsonl
+RoboTwin,stack_blocks_two,110044,1,200,128,72,stack green on red,,,robotwin/stack_blocks_two/110044_1/stack_blocks_two_110044_success.mp4,robotwin/stack_blocks_two/110044_1/actions.jsonl
+RoboTwin,stack_blocks_two,110045,1,300,192,108,stack green on red,,,robotwin/stack_blocks_two/110045_1/stack_blocks_two_110045_success.mp4,robotwin/stack_blocks_two/110045_1/actions.jsonl
+RoboTwin,stack_blocks_two,110046,1,503,320,183,stack green on red,,,robotwin/stack_blocks_two/110046_1/stack_blocks_two_110046_success.mp4,robotwin/stack_blocks_two/110046_1/actions.jsonl
+RoboTwin,stack_blocks_two,110047,1,198,128,70,stack green on red,,,robotwin/stack_blocks_two/110047_1/stack_blocks_two_110047_success.mp4,robotwin/stack_blocks_two/110047_1/actions.jsonl
+RoboTwin,stack_blocks_two,110048,0,800,469,331,stack green on red,stack_xy|stack_height,,robotwin/stack_blocks_two/110048_1/stack_blocks_two_110048_failure.mp4,robotwin/stack_blocks_two/110048_1/actions.jsonl
+RoboTwin,stack_blocks_two,110049,1,405,256,149,stack green on red,,,robotwin/stack_blocks_two/110049_1/stack_blocks_two_110049_success.mp4,robotwin/stack_blocks_two/110049_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110000,1,408,256,152,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110000_1/blocks_ranking_size_110000_success.mp4,robotwin/blocks_ranking_size/110000_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110001,0,1200,1164,36,arrange the blocks from largest to smallest,x_gap|y_alignment,,robotwin/blocks_ranking_size/110001_1/blocks_ranking_size_110001_failure.mp4,robotwin/blocks_ranking_size/110001_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110002,0,1200,1093,107,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110002_1/blocks_ranking_size_110002_failure.mp4,robotwin/blocks_ranking_size/110002_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110003,0,1200,768,432,arrange the blocks from largest to smallest,x_gap|y_alignment|right_gripper_open,,robotwin/blocks_ranking_size/110003_1/blocks_ranking_size_110003_failure.mp4,robotwin/blocks_ranking_size/110003_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110004,1,1181,704,477,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110004_1/blocks_ranking_size_110004_success.mp4,robotwin/blocks_ranking_size/110004_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110005,1,1043,640,403,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110005_1/blocks_ranking_size_110005_success.mp4,robotwin/blocks_ranking_size/110005_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110006,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110006_1/blocks_ranking_size_110006_failure.mp4,robotwin/blocks_ranking_size/110006_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110007,0,1200,762,438,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110007_1/blocks_ranking_size_110007_failure.mp4,robotwin/blocks_ranking_size/110007_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110008,1,394,256,138,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110008_1/blocks_ranking_size_110008_success.mp4,robotwin/blocks_ranking_size/110008_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110009,0,1200,832,368,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110009_1/blocks_ranking_size_110009_failure.mp4,robotwin/blocks_ranking_size/110009_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110010,0,1200,768,432,arrange the blocks from largest to smallest,y_alignment,,robotwin/blocks_ranking_size/110010_1/blocks_ranking_size_110010_failure.mp4,robotwin/blocks_ranking_size/110010_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110011,0,1200,856,344,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110011_1/blocks_ranking_size_110011_failure.mp4,robotwin/blocks_ranking_size/110011_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110012,0,1200,1132,68,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110012_1/blocks_ranking_size_110012_failure.mp4,robotwin/blocks_ranking_size/110012_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110013,0,1200,1010,190,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110013_1/blocks_ranking_size_110013_failure.mp4,robotwin/blocks_ranking_size/110013_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110014,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110014_1/blocks_ranking_size_110014_failure.mp4,robotwin/blocks_ranking_size/110014_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110015,1,508,320,188,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110015_1/blocks_ranking_size_110015_success.mp4,robotwin/blocks_ranking_size/110015_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110016,0,1200,1097,103,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110016_1/blocks_ranking_size_110016_failure.mp4,robotwin/blocks_ranking_size/110016_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110017,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110017_1/blocks_ranking_size_110017_failure.mp4,robotwin/blocks_ranking_size/110017_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110018,1,1051,640,411,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110018_1/blocks_ranking_size_110018_success.mp4,robotwin/blocks_ranking_size/110018_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110019,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110019_1/blocks_ranking_size_110019_failure.mp4,robotwin/blocks_ranking_size/110019_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110020,0,1200,786,414,arrange the blocks from largest to smallest,x_gap,,robotwin/blocks_ranking_size/110020_1/blocks_ranking_size_110020_failure.mp4,robotwin/blocks_ranking_size/110020_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110021,0,1200,747,453,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110021_1/blocks_ranking_size_110021_failure.mp4,robotwin/blocks_ranking_size/110021_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110022,0,1200,752,448,arrange the blocks from largest to smallest,size_order|y_alignment,,robotwin/blocks_ranking_size/110022_1/blocks_ranking_size_110022_failure.mp4,robotwin/blocks_ranking_size/110022_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110023,0,1200,704,496,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110023_1/blocks_ranking_size_110023_failure.mp4,robotwin/blocks_ranking_size/110023_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110024,1,411,256,155,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110024_1/blocks_ranking_size_110024_success.mp4,robotwin/blocks_ranking_size/110024_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110025,0,1200,1095,105,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110025_1/blocks_ranking_size_110025_failure.mp4,robotwin/blocks_ranking_size/110025_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110026,0,1200,1164,36,arrange the blocks from largest to smallest,x_gap|y_alignment,,robotwin/blocks_ranking_size/110026_1/blocks_ranking_size_110026_failure.mp4,robotwin/blocks_ranking_size/110026_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110027,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap,,robotwin/blocks_ranking_size/110027_1/blocks_ranking_size_110027_failure.mp4,robotwin/blocks_ranking_size/110027_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110028,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110028_1/blocks_ranking_size_110028_failure.mp4,robotwin/blocks_ranking_size/110028_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110029,0,1200,1004,196,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110029_1/blocks_ranking_size_110029_failure.mp4,robotwin/blocks_ranking_size/110029_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110030,0,1200,768,432,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110030_1/blocks_ranking_size_110030_failure.mp4,robotwin/blocks_ranking_size/110030_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110031,1,1160,704,456,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110031_1/blocks_ranking_size_110031_success.mp4,robotwin/blocks_ranking_size/110031_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110032,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap,,robotwin/blocks_ranking_size/110032_1/blocks_ranking_size_110032_failure.mp4,robotwin/blocks_ranking_size/110032_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110033,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110033_1/blocks_ranking_size_110033_failure.mp4,robotwin/blocks_ranking_size/110033_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110034,0,1200,811,389,arrange the blocks from largest to smallest,y_alignment,,robotwin/blocks_ranking_size/110034_1/blocks_ranking_size_110034_failure.mp4,robotwin/blocks_ranking_size/110034_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110035,0,1200,929,271,arrange the blocks from largest to smallest,x_gap|y_alignment,,robotwin/blocks_ranking_size/110035_1/blocks_ranking_size_110035_failure.mp4,robotwin/blocks_ranking_size/110035_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110036,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110036_1/blocks_ranking_size_110036_failure.mp4,robotwin/blocks_ranking_size/110036_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110037,1,405,256,149,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110037_1/blocks_ranking_size_110037_success.mp4,robotwin/blocks_ranking_size/110037_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110038,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110038_1/blocks_ranking_size_110038_failure.mp4,robotwin/blocks_ranking_size/110038_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110039,1,507,320,187,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110039_1/blocks_ranking_size_110039_success.mp4,robotwin/blocks_ranking_size/110039_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110040,1,294,192,102,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110040_1/blocks_ranking_size_110040_success.mp4,robotwin/blocks_ranking_size/110040_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110041,0,1200,768,432,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment|right_gripper_open,,robotwin/blocks_ranking_size/110041_1/blocks_ranking_size_110041_failure.mp4,robotwin/blocks_ranking_size/110041_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110042,0,1200,1130,70,arrange the blocks from largest to smallest,y_alignment,,robotwin/blocks_ranking_size/110042_1/blocks_ranking_size_110042_failure.mp4,robotwin/blocks_ranking_size/110042_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110043,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110043_1/blocks_ranking_size_110043_failure.mp4,robotwin/blocks_ranking_size/110043_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110044,0,1200,1164,36,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110044_1/blocks_ranking_size_110044_failure.mp4,robotwin/blocks_ranking_size/110044_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110045,1,391,256,135,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110045_1/blocks_ranking_size_110045_success.mp4,robotwin/blocks_ranking_size/110045_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110046,1,1131,704,427,arrange the blocks from largest to smallest,,,robotwin/blocks_ranking_size/110046_1/blocks_ranking_size_110046_success.mp4,robotwin/blocks_ranking_size/110046_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110047,0,1200,757,443,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110047_1/blocks_ranking_size_110047_failure.mp4,robotwin/blocks_ranking_size/110047_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110048,0,1200,763,437,arrange the blocks from largest to smallest,size_order|x_gap|y_alignment,,robotwin/blocks_ranking_size/110048_1/blocks_ranking_size_110048_failure.mp4,robotwin/blocks_ranking_size/110048_1/actions.jsonl
+RoboTwin,blocks_ranking_size,110049,0,1200,1164,36,arrange the blocks from largest to smallest,x_gap|y_alignment,,robotwin/blocks_ranking_size/110049_1/blocks_ranking_size_110049_failure.mp4,robotwin/blocks_ranking_size/110049_1/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100100,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100100/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100100/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100101,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100101/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100101/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100102,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100102/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100102/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100103,0,100,8,92,,cubeB_placed,,maniskill/TwoRobotStackCube-v1/seed_100103/failure.mp4,maniskill/TwoRobotStackCube-v1/seed_100103/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100104,1,90,8,82,,,,maniskill/TwoRobotStackCube-v1/seed_100104/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100104/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100105,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100105/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100105/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100106,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100106/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100106/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100107,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100107/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100107/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100108,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100108/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100108/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100109,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100109/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100109/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100110,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100110/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100110/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100111,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100111/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100111/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100112,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100112/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100112/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100113,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100113/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100113/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100114,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100114/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100114/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100115,1,90,8,82,,,,maniskill/TwoRobotStackCube-v1/seed_100115/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100115/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100116,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100116/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100116/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100117,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100117/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100117/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100118,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100118/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100118/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100119,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100119/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100119/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100120,0,100,8,92,,is_cubeA_on_cubeB,,maniskill/TwoRobotStackCube-v1/seed_100120/failure.mp4,maniskill/TwoRobotStackCube-v1/seed_100120/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100121,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100121/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100121/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100122,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100122/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100122/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100123,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100123/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100123/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100124,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100124/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100124/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100125,0,100,8,92,,is_cubeA_on_cubeB,,maniskill/TwoRobotStackCube-v1/seed_100125/failure.mp4,maniskill/TwoRobotStackCube-v1/seed_100125/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100126,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100126/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100126/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100127,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100127/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100127/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100128,0,100,8,92,,cubeB_placed,,maniskill/TwoRobotStackCube-v1/seed_100128/failure.mp4,maniskill/TwoRobotStackCube-v1/seed_100128/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100129,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100129/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100129/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100130,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100130/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100130/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100131,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100131/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100131/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100132,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100132/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100132/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100133,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100133/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100133/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100134,0,100,8,92,,cubeB_placed,,maniskill/TwoRobotStackCube-v1/seed_100134/failure.mp4,maniskill/TwoRobotStackCube-v1/seed_100134/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100135,0,100,8,92,,is_cubeA_on_cubeB|cubeB_placed,,maniskill/TwoRobotStackCube-v1/seed_100135/failure.mp4,maniskill/TwoRobotStackCube-v1/seed_100135/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100136,0,100,8,92,,is_cubeA_on_cubeB|cubeB_placed,,maniskill/TwoRobotStackCube-v1/seed_100136/failure.mp4,maniskill/TwoRobotStackCube-v1/seed_100136/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100137,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100137/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100137/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100138,0,100,8,92,,is_cubeA_on_cubeB,,maniskill/TwoRobotStackCube-v1/seed_100138/failure.mp4,maniskill/TwoRobotStackCube-v1/seed_100138/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100139,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100139/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100139/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100140,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100140/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100140/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100141,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100141/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100141/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100142,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100142/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100142/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100143,1,87,8,79,,,,maniskill/TwoRobotStackCube-v1/seed_100143/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100143/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100144,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100144/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100144/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100145,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100145/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100145/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100146,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100146/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100146/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100147,1,89,8,81,,,,maniskill/TwoRobotStackCube-v1/seed_100147/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100147/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100148,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100148/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100148/actions.jsonl
+ManiSkill,TwoRobotStackCube-v1,100149,1,88,8,80,,,,maniskill/TwoRobotStackCube-v1/seed_100149/success.mp4,maniskill/TwoRobotStackCube-v1/seed_100149/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100100,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100100/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100100/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100101,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100101/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100101/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100102,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100102/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100102/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100103,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100103/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100103/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100104,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100104/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100104/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100105,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100105/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100105/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100106,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100106/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100106/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100107,1,80,8,72,,,,maniskill/TwoRobotPickCube-v1/seed_100107/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100107/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100108,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100108/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100108/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100109,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100109/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100109/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100110,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100110/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100110/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100111,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100111/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100111/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100112,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100112/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100112/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100113,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100113/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100113/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100114,1,83,8,75,,,,maniskill/TwoRobotPickCube-v1/seed_100114/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100114/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100115,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100115/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100115/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100116,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100116/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100116/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100117,1,80,8,72,,,,maniskill/TwoRobotPickCube-v1/seed_100117/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100117/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100118,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100118/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100118/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100119,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100119/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100119/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100120,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100120/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100120/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100121,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100121/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100121/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100122,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100122/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100122/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100123,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100123/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100123/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100124,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100124/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100124/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100125,1,80,8,72,,,,maniskill/TwoRobotPickCube-v1/seed_100125/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100125/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100126,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100126/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100126/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100127,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100127/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100127/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100128,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100128/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100128/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100129,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100129/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100129/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100130,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100130/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100130/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100131,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100131/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100131/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100132,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100132/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100132/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100133,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100133/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100133/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100134,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100134/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100134/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100135,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100135/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100135/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100136,1,80,8,72,,,,maniskill/TwoRobotPickCube-v1/seed_100136/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100136/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100137,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100137/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100137/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100138,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100138/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100138/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100139,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100139/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100139/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100140,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100140/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100140/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100141,1,80,8,72,,,,maniskill/TwoRobotPickCube-v1/seed_100141/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100141/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100142,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100142/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100142/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100143,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100143/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100143/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100144,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100144/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100144/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100145,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100145/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100145/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100146,1,82,8,74,,,,maniskill/TwoRobotPickCube-v1/seed_100146/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100146/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100147,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100147/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100147/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100148,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100148/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100148/actions.jsonl
+ManiSkill,TwoRobotPickCube-v1,100149,1,81,8,73,,,,maniskill/TwoRobotPickCube-v1/seed_100149/success.mp4,maniskill/TwoRobotPickCube-v1/seed_100149/actions.jsonl
+VLABench,select_fruit,42000,1,98,16,82,Put the banana into the plate_seen,,,vlabench/case_00/rollout.mp4,vlabench/case_00/actions.jsonl
+VLABench,select_fruit,42001,1,105,16,89,Put the banana into the plate_seen,,,vlabench/case_01/rollout.mp4,vlabench/case_01/actions.jsonl
+VLABench,select_fruit,42002,1,105,16,89,Put the banana into the plate_seen,,,vlabench/case_02/rollout.mp4,vlabench/case_02/actions.jsonl
+VLABench,select_fruit,42003,0,500,96,404,Put the pear into the plate_seen,step_limit,,vlabench/case_03/rollout.mp4,vlabench/case_03/actions.jsonl
+VLABench,select_fruit,42004,0,500,80,420,Put the orange into the plate_seen,step_limit,,vlabench/case_04/rollout.mp4,vlabench/case_04/actions.jsonl
+VLABench,select_fruit,42005,1,100,16,84,Put the pear into the plate_seen,,,vlabench/case_05/rollout.mp4,vlabench/case_05/actions.jsonl
+VLABench,select_fruit,42006,0,500,96,404,Put the pear into the plate_seen,step_limit,,vlabench/case_06/rollout.mp4,vlabench/case_06/actions.jsonl
+VLABench,select_fruit,42007,0,500,96,404,Put the orange into the plate_seen,step_limit,,vlabench/case_07/rollout.mp4,vlabench/case_07/actions.jsonl
+VLABench,select_fruit,42008,0,500,80,420,Put the pear into the plate_seen,step_limit,,vlabench/case_08/rollout.mp4,vlabench/case_08/actions.jsonl
+VLABench,select_fruit,42009,1,91,16,75,Put the banana into the plate_seen,,,vlabench/case_09/rollout.mp4,vlabench/case_09/actions.jsonl
+VLABench,select_fruit,42010,0,500,82,418,Put the orange into the plate_seen,step_limit,,vlabench/case_10/rollout.mp4,vlabench/case_10/actions.jsonl
+VLABench,select_fruit,42011,0,500,96,404,Put the apple into the plate_seen,step_limit,,vlabench/case_11/rollout.mp4,vlabench/case_11/actions.jsonl
+VLABench,select_fruit,42012,0,500,112,388,Put the apple into the plate_seen,step_limit,,vlabench/case_12/rollout.mp4,vlabench/case_12/actions.jsonl
+VLABench,select_fruit,42013,0,500,80,420,Put the apple into the plate_seen,step_limit,,vlabench/case_13/rollout.mp4,vlabench/case_13/actions.jsonl
+VLABench,select_fruit,42014,0,500,103,397,Put the apple into the plate_seen,step_limit,,vlabench/case_14/rollout.mp4,vlabench/case_14/actions.jsonl
+VLABench,select_fruit,42015,0,500,91,409,Put the apple into the plate_seen,step_limit,,vlabench/case_15/rollout.mp4,vlabench/case_15/actions.jsonl
+VLABench,select_fruit,42016,0,500,96,404,Put the pear into the plate_seen,step_limit,,vlabench/case_16/rollout.mp4,vlabench/case_16/actions.jsonl
+VLABench,select_fruit,42017,0,500,80,420,Put the apple into the plate_seen,step_limit,,vlabench/case_17/rollout.mp4,vlabench/case_17/actions.jsonl
+VLABench,select_fruit,42018,0,500,258,242,Put the banana into the plate_seen,step_limit,,vlabench/case_18/rollout.mp4,vlabench/case_18/actions.jsonl
+VLABench,select_fruit,42019,1,108,16,92,Put the banana into the plate_seen,,,vlabench/case_19/rollout.mp4,vlabench/case_19/actions.jsonl
+VLABench,select_fruit,42020,0,500,80,420,Put the orange into the plate_seen,step_limit,,vlabench/case_20/rollout.mp4,vlabench/case_20/actions.jsonl
+VLABench,select_fruit,42021,0,500,94,406,Put the apple into the plate_seen,step_limit,,vlabench/case_21/rollout.mp4,vlabench/case_21/actions.jsonl
+VLABench,select_fruit,42022,0,500,80,420,Put the orange into the plate_seen,step_limit,,vlabench/case_22/rollout.mp4,vlabench/case_22/actions.jsonl
+VLABench,select_fruit,42023,1,104,16,88,Put the banana into the plate_seen,,,vlabench/case_23/rollout.mp4,vlabench/case_23/actions.jsonl
+VLABench,select_fruit,42024,1,108,16,92,Put the banana into the plate_seen,,,vlabench/case_24/rollout.mp4,vlabench/case_24/actions.jsonl
+VLABench,select_fruit,42025,0,500,80,420,Put the apple into the plate_seen,step_limit,,vlabench/case_25/rollout.mp4,vlabench/case_25/actions.jsonl
+VLABench,select_fruit,42026,0,500,80,420,Put the orange into the plate_seen,step_limit,,vlabench/case_26/rollout.mp4,vlabench/case_26/actions.jsonl
+VLABench,select_fruit,42027,0,500,112,388,Put the pear into the plate_seen,step_limit,,vlabench/case_27/rollout.mp4,vlabench/case_27/actions.jsonl
+VLABench,select_fruit,42028,0,500,84,416,Put the orange into the plate_seen,step_limit,,vlabench/case_28/rollout.mp4,vlabench/case_28/actions.jsonl
+VLABench,select_fruit,42029,0,500,96,404,Put the apple into the plate_seen,step_limit,,vlabench/case_29/rollout.mp4,vlabench/case_29/actions.jsonl
+VLABench,select_fruit,42030,1,271,48,223,Put the pear into the plate_seen,,,vlabench/case_30/rollout.mp4,vlabench/case_30/actions.jsonl
+VLABench,select_fruit,42031,0,500,96,404,Put the pear into the plate_seen,step_limit,,vlabench/case_31/rollout.mp4,vlabench/case_31/actions.jsonl
+VLABench,select_fruit,42032,0,500,86,414,Put the apple into the plate_seen,step_limit,,vlabench/case_32/rollout.mp4,vlabench/case_32/actions.jsonl
+VLABench,select_fruit,42033,0,500,80,420,Put the orange into the plate_seen,step_limit,,vlabench/case_33/rollout.mp4,vlabench/case_33/actions.jsonl
+VLABench,select_fruit,42034,0,500,107,393,Put the pear into the plate_seen,step_limit,,vlabench/case_34/rollout.mp4,vlabench/case_34/actions.jsonl
+VLABench,select_fruit,42035,0,500,112,388,Put the pear into the plate_seen,step_limit,,vlabench/case_35/rollout.mp4,vlabench/case_35/actions.jsonl
+VLABench,select_fruit,42036,1,122,24,98,Put the banana into the plate_seen,,,vlabench/case_36/rollout.mp4,vlabench/case_36/actions.jsonl
+VLABench,select_fruit,42037,0,500,80,420,Put the orange into the plate_seen,step_limit,,vlabench/case_37/rollout.mp4,vlabench/case_37/actions.jsonl
+VLABench,select_fruit,42038,1,354,64,290,Put the banana into the plate_seen,,,vlabench/case_38/rollout.mp4,vlabench/case_38/actions.jsonl
+VLABench,select_fruit,42039,1,85,16,69,Put the banana into the plate_seen,,,vlabench/case_39/rollout.mp4,vlabench/case_39/actions.jsonl
+VLABench,select_fruit,42040,0,500,80,420,Put the orange into the plate_seen,step_limit,,vlabench/case_40/rollout.mp4,vlabench/case_40/actions.jsonl
+VLABench,select_fruit,42041,0,500,96,404,Put the apple into the plate_seen,step_limit,,vlabench/case_41/rollout.mp4,vlabench/case_41/actions.jsonl
+VLABench,select_fruit,42042,0,500,96,404,Put the apple into the plate_seen,step_limit,,vlabench/case_42/rollout.mp4,vlabench/case_42/actions.jsonl
+VLABench,select_fruit,42043,0,500,240,260,Put the apple into the plate_seen,step_limit,,vlabench/case_43/rollout.mp4,vlabench/case_43/actions.jsonl
+VLABench,select_fruit,42044,0,500,96,404,Put the orange into the plate_seen,step_limit,,vlabench/case_44/rollout.mp4,vlabench/case_44/actions.jsonl
+VLABench,select_fruit,42045,0,500,96,404,Put the orange into the plate_seen,step_limit,,vlabench/case_45/rollout.mp4,vlabench/case_45/actions.jsonl
+VLABench,select_fruit,42046,1,90,16,74,Put the banana into the plate_seen,,,vlabench/case_46/rollout.mp4,vlabench/case_46/actions.jsonl
+VLABench,select_fruit,42047,1,108,16,92,Put the banana into the plate_seen,,,vlabench/case_47/rollout.mp4,vlabench/case_47/actions.jsonl
+VLABench,select_fruit,42048,0,500,80,420,Put the orange into the plate_seen,step_limit,,vlabench/case_48/rollout.mp4,vlabench/case_48/actions.jsonl
+VLABench,select_fruit,42049,1,97,16,81,Put the pear into the plate_seen,,,vlabench/case_49/rollout.mp4,vlabench/case_49/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100000,1,299,192,107,,,True,mujoco/seed_100000/mujoco_blocks_ranking_rgb_seed_100000_success.mp4,mujoco/seed_100000/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100001,1,309,192,117,,,True,mujoco/seed_100001/mujoco_blocks_ranking_rgb_seed_100001_success.mp4,mujoco/seed_100001/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100002,0,1200,1121,79,,wrong_rgb_order|blocks_too_far_apart|blocks_not_aligned|left_gripper_not_open,True,mujoco/seed_100002/mujoco_blocks_ranking_rgb_seed_100002_failure.mp4,mujoco/seed_100002/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100003,1,311,192,119,,,True,mujoco/seed_100003/mujoco_blocks_ranking_rgb_seed_100003_success.mp4,mujoco/seed_100003/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100004,1,307,192,115,,,True,mujoco/seed_100004/mujoco_blocks_ranking_rgb_seed_100004_success.mp4,mujoco/seed_100004/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100005,1,314,192,122,,,True,mujoco/seed_100005/mujoco_blocks_ranking_rgb_seed_100005_success.mp4,mujoco/seed_100005/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100006,1,318,192,126,,,True,mujoco/seed_100006/mujoco_blocks_ranking_rgb_seed_100006_success.mp4,mujoco/seed_100006/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100007,1,303,192,111,,,True,mujoco/seed_100007/mujoco_blocks_ranking_rgb_seed_100007_success.mp4,mujoco/seed_100007/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100008,1,294,192,102,,,True,mujoco/seed_100008/mujoco_blocks_ranking_rgb_seed_100008_success.mp4,mujoco/seed_100008/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100009,1,315,192,123,,,True,mujoco/seed_100009/mujoco_blocks_ranking_rgb_seed_100009_success.mp4,mujoco/seed_100009/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100010,1,323,192,131,,,True,mujoco/seed_100010/mujoco_blocks_ranking_rgb_seed_100010_success.mp4,mujoco/seed_100010/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100011,1,304,192,112,,,True,mujoco/seed_100011/mujoco_blocks_ranking_rgb_seed_100011_success.mp4,mujoco/seed_100011/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100012,1,312,192,120,,,True,mujoco/seed_100012/mujoco_blocks_ranking_rgb_seed_100012_success.mp4,mujoco/seed_100012/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100013,1,304,192,112,,,True,mujoco/seed_100013/mujoco_blocks_ranking_rgb_seed_100013_success.mp4,mujoco/seed_100013/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100014,1,316,192,124,,,True,mujoco/seed_100014/mujoco_blocks_ranking_rgb_seed_100014_success.mp4,mujoco/seed_100014/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100015,1,308,192,116,,,True,mujoco/seed_100015/mujoco_blocks_ranking_rgb_seed_100015_success.mp4,mujoco/seed_100015/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100016,1,304,192,112,,,True,mujoco/seed_100016/mujoco_blocks_ranking_rgb_seed_100016_success.mp4,mujoco/seed_100016/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100017,1,196,128,68,,,True,mujoco/seed_100017/mujoco_blocks_ranking_rgb_seed_100017_success.mp4,mujoco/seed_100017/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100018,1,307,192,115,,,True,mujoco/seed_100018/mujoco_blocks_ranking_rgb_seed_100018_success.mp4,mujoco/seed_100018/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100019,1,317,192,125,,,True,mujoco/seed_100019/mujoco_blocks_ranking_rgb_seed_100019_success.mp4,mujoco/seed_100019/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100020,1,304,192,112,,,False,mujoco/seed_100020/mujoco_blocks_ranking_rgb_seed_100020_success.mp4,mujoco/seed_100020/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100021,1,313,192,121,,,True,mujoco/seed_100021/mujoco_blocks_ranking_rgb_seed_100021_success.mp4,mujoco/seed_100021/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100022,1,298,192,106,,,True,mujoco/seed_100022/mujoco_blocks_ranking_rgb_seed_100022_success.mp4,mujoco/seed_100022/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100023,1,314,192,122,,,True,mujoco/seed_100023/mujoco_blocks_ranking_rgb_seed_100023_success.mp4,mujoco/seed_100023/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100024,1,305,192,113,,,True,mujoco/seed_100024/mujoco_blocks_ranking_rgb_seed_100024_success.mp4,mujoco/seed_100024/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100025,1,312,192,120,,,True,mujoco/seed_100025/mujoco_blocks_ranking_rgb_seed_100025_success.mp4,mujoco/seed_100025/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100026,1,306,192,114,,,True,mujoco/seed_100026/mujoco_blocks_ranking_rgb_seed_100026_success.mp4,mujoco/seed_100026/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100027,1,307,192,115,,,True,mujoco/seed_100027/mujoco_blocks_ranking_rgb_seed_100027_success.mp4,mujoco/seed_100027/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100028,1,318,192,126,,,True,mujoco/seed_100028/mujoco_blocks_ranking_rgb_seed_100028_success.mp4,mujoco/seed_100028/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100029,1,300,192,108,,,True,mujoco/seed_100029/mujoco_blocks_ranking_rgb_seed_100029_success.mp4,mujoco/seed_100029/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100030,1,314,192,122,,,False,mujoco/seed_100030/mujoco_blocks_ranking_rgb_seed_100030_success.mp4,mujoco/seed_100030/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100031,1,305,192,113,,,True,mujoco/seed_100031/mujoco_blocks_ranking_rgb_seed_100031_success.mp4,mujoco/seed_100031/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100032,1,309,192,117,,,False,mujoco/seed_100032/mujoco_blocks_ranking_rgb_seed_100032_success.mp4,mujoco/seed_100032/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100033,1,315,192,123,,,True,mujoco/seed_100033/mujoco_blocks_ranking_rgb_seed_100033_success.mp4,mujoco/seed_100033/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100034,1,300,192,108,,,True,mujoco/seed_100034/mujoco_blocks_ranking_rgb_seed_100034_success.mp4,mujoco/seed_100034/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100035,1,300,192,108,,,False,mujoco/seed_100035/mujoco_blocks_ranking_rgb_seed_100035_success.mp4,mujoco/seed_100035/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100036,1,306,192,114,,,True,mujoco/seed_100036/mujoco_blocks_ranking_rgb_seed_100036_success.mp4,mujoco/seed_100036/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100037,1,305,192,113,,,False,mujoco/seed_100037/mujoco_blocks_ranking_rgb_seed_100037_success.mp4,mujoco/seed_100037/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100038,1,309,192,117,,,True,mujoco/seed_100038/mujoco_blocks_ranking_rgb_seed_100038_success.mp4,mujoco/seed_100038/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100039,1,312,192,120,,,True,mujoco/seed_100039/mujoco_blocks_ranking_rgb_seed_100039_success.mp4,mujoco/seed_100039/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100040,1,308,192,116,,,True,mujoco/seed_100040/mujoco_blocks_ranking_rgb_seed_100040_success.mp4,mujoco/seed_100040/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100041,1,305,192,113,,,True,mujoco/seed_100041/mujoco_blocks_ranking_rgb_seed_100041_success.mp4,mujoco/seed_100041/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100042,1,302,192,110,,,True,mujoco/seed_100042/mujoco_blocks_ranking_rgb_seed_100042_success.mp4,mujoco/seed_100042/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100043,1,299,192,107,,,True,mujoco/seed_100043/mujoco_blocks_ranking_rgb_seed_100043_success.mp4,mujoco/seed_100043/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100044,1,313,192,121,,,True,mujoco/seed_100044/mujoco_blocks_ranking_rgb_seed_100044_success.mp4,mujoco/seed_100044/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100045,1,311,192,119,,,True,mujoco/seed_100045/mujoco_blocks_ranking_rgb_seed_100045_success.mp4,mujoco/seed_100045/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100046,1,312,192,120,,,True,mujoco/seed_100046/mujoco_blocks_ranking_rgb_seed_100046_success.mp4,mujoco/seed_100046/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100047,1,304,192,112,,,True,mujoco/seed_100047/mujoco_blocks_ranking_rgb_seed_100047_success.mp4,mujoco/seed_100047/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100048,1,308,192,116,,,True,mujoco/seed_100048/mujoco_blocks_ranking_rgb_seed_100048_success.mp4,mujoco/seed_100048/actions.jsonl
+MuJoCo,blocks_ranking_rgb,100049,1,317,192,125,,,True,mujoco/seed_100049/mujoco_blocks_ranking_rgb_seed_100049_success.mp4,mujoco/seed_100049/actions.jsonl

@@ -1,0 +1,3060 @@
+{
+  "task": "TwoRobotPickCube-v1",
+  "requested_seeds": [
+    100100,
+    100101,
+    100102,
+    100103,
+    100104,
+    100105,
+    100106,
+    100107,
+    100108,
+    100109,
+    100110,
+    100111,
+    100112,
+    100113,
+    100114,
+    100115,
+    100116,
+    100117,
+    100118,
+    100119,
+    100120,
+    100121,
+    100122,
+    100123,
+    100124,
+    100125,
+    100126,
+    100127,
+    100128,
+    100129,
+    100130,
+    100131,
+    100132,
+    100133,
+    100134,
+    100135,
+    100136,
+    100137,
+    100138,
+    100139,
+    100140,
+    100141,
+    100142,
+    100143,
+    100144,
+    100145,
+    100146,
+    100147,
+    100148,
+    100149
+  ],
+  "completed": 50,
+  "successes": 50,
+  "adapter_sha256": "826514c1e66230dd2e06453648143cb4d085ddce2ea3c01035aa800fa7196639",
+  "trials": [
+    {
+      "seed": 100100,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100100/success.mp4",
+      "trace": "seed_100100/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.0028936295379750464,
+            -0.18350019139267726,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004888262041750767,
+          "goal_source": "fixed_transfer",
+          "angle": -0.46364760900080615
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.00024838560014398686,
+            -0.0003347114084788008,
+            0.02
+          ],
+          "target": [
+            -0.04349455237388611,
+            0.12528206408023834,
+            0.04766782745718956
+          ],
+          "max_waypoint_ik_error": 0.000492624643222137,
+          "goal_source": "scene_goal",
+          "angle": -0.4615981694326327
+        }
+      ]
+    },
+    {
+      "seed": 100101,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100101/success.mp4",
+      "trace": "seed_100101/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.030662833189776258,
+            -0.1781857663582113,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004889279518675305,
+          "goal_source": "fixed_transfer",
+          "angle": 0.22679871536881668
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.004219173557987608,
+            -0.0025739116134320707,
+            0.02
+          ],
+          "target": [
+            0.024163726717233658,
+            0.10007695853710175,
+            0.170627161860466
+          ],
+          "max_waypoint_ik_error": 0.0004889882322944175,
+          "goal_source": "scene_goal",
+          "angle": 0.2758230333942322
+        }
+      ]
+    },
+    {
+      "seed": 100102,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100102/success.mp4",
+      "trace": "seed_100102/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.023377855454371498,
+            -0.13323915800847005,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.00048890007867131,
+          "goal_source": "fixed_transfer",
+          "angle": -0.6747406721564169
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.0021153958778234675,
+            -0.000997718998226824,
+            0.02
+          ],
+          "target": [
+            -0.016537576913833618,
+            0.18469096720218658,
+            0.25388428568840027
+          ],
+          "max_waypoint_ik_error": 0.0004892142170242998,
+          "goal_source": "scene_goal",
+          "angle": -0.6720648384166348
+        }
+      ]
+    },
+    {
+      "seed": 100103,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100103/success.mp4",
+      "trace": "seed_100103/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.043403449643501645,
+            -0.13864990858340803,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004890109867004824,
+          "goal_source": "fixed_transfer",
+          "angle": -0.5191456874269753
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.002682129396491406,
+            -0.00014638620019128724,
+            0.02
+          ],
+          "target": [
+            0.005906492471694946,
+            0.18660184741020203,
+            0.07509303838014603
+          ],
+          "max_waypoint_ik_error": 0.0004892384645536397,
+          "goal_source": "scene_goal",
+          "angle": -0.5170025058069537
+        }
+      ]
+    },
+    {
+      "seed": 100104,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100104/success.mp4",
+      "trace": "seed_100104/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.013864990858340804,
+            -0.18506752346793523,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004887449337123924,
+          "goal_source": "fixed_transfer",
+          "angle": -0.7853981633974478
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.0012281733440791167,
+            -0.001222408824718144,
+            0.02
+          ],
+          "target": [
+            0.037105049937963486,
+            0.1175660640001297,
+            0.10801506042480469
+          ],
+          "max_waypoint_ik_error": 0.0004892158657746999,
+          "goal_source": "scene_goal",
+          "angle": -0.7824366842612964
+        }
+      ]
+    },
+    {
+      "seed": 100105,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100105/success.mp4",
+      "trace": "seed_100105/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.004080663375525443,
+            -0.12770625281383502,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004954665027010483,
+          "goal_source": "fixed_transfer",
+          "angle": 0.5880026035475674
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.004303834614013468,
+            -0.002617599391488739,
+            0.02
+          ],
+          "target": [
+            0.014766249805688858,
+            0.1344437301158905,
+            0.14963404834270477
+          ],
+          "max_waypoint_ik_error": 0.0004891602983930038,
+          "goal_source": "scene_goal",
+          "angle": 0.5860808438933929
+        }
+      ]
+    },
+    {
+      "seed": 100106,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100106/success.mp4",
+      "trace": "seed_100106/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.036417162029392346,
+            -0.10244125565938417,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004885278304463415,
+          "goal_source": "fixed_transfer",
+          "angle": -0.6287962864154326
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.0023108758512172065,
+            0.00021210044849698934,
+            0.02
+          ],
+          "target": [
+            -0.02059832215309143,
+            0.17359866201877594,
+            0.2155800759792328
+          ],
+          "max_waypoint_ik_error": 0.000497606405717804,
+          "goal_source": "scene_goal",
+          "angle": -0.6262656586610532
+        }
+      ]
+    },
+    {
+      "seed": 100107,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 80,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 72
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100107/success.mp4",
+      "trace": "seed_100107/actions.jsonl",
+      "frames": 81,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.002290730261361666,
+            -0.11489852490639654,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004946019959836288,
+          "goal_source": "fixed_transfer",
+          "angle": 0.14189758076958103
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.000712787850089526,
+            -0.00010801626944081238,
+            0.02
+          ],
+          "target": [
+            0.04533225670456886,
+            0.10161270201206207,
+            0.02550119161605835
+          ],
+          "max_waypoint_ik_error": 0.0004890106656873004,
+          "goal_source": "scene_goal",
+          "angle": 0.14153133573034182
+        }
+      ]
+    },
+    {
+      "seed": 100108,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100108/success.mp4",
+      "trace": "seed_100108/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.04739260743493472,
+            -0.15261608173216057,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.000489095210734001,
+          "goal_source": "fixed_transfer",
+          "angle": -0.6107260988279144
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0009023926132689895,
+            2.5206233922164464e-05,
+            0.02
+          ],
+          "target": [
+            -0.013728231191635132,
+            0.15019862353801727,
+            0.13002607226371765
+          ],
+          "max_waypoint_ik_error": 0.0004987107688175288,
+          "goal_source": "scene_goal",
+          "angle": -0.5607245645161907
+        }
+      ]
+    },
+    {
+      "seed": 100109,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100109/success.mp4",
+      "trace": "seed_100109/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.04424742032621602,
+            -0.11104046256977691,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004886280690251661,
+          "goal_source": "fixed_transfer",
+          "angle": -0.32175108979246314
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.0005802469360011737,
+            6.0860845187532195e-05,
+            0.02
+          ],
+          "target": [
+            -0.03811889886856079,
+            0.17095805704593658,
+            0.07098541408777237
+          ],
+          "max_waypoint_ik_error": 0.0004892121960026496,
+          "goal_source": "scene_goal",
+          "angle": -0.32026003705988854
+        }
+      ]
+    },
+    {
+      "seed": 100110,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100110/success.mp4",
+      "trace": "seed_100110/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.0342972274742457,
+            -0.16374164486311382,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004887164045717095,
+          "goal_source": "fixed_transfer",
+          "angle": 0.7086262721276704
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0023594124979896963,
+            -0.001489922577090623,
+            0.02
+          ],
+          "target": [
+            -0.015335362404584885,
+            0.16455285251140594,
+            0.1484351009130478
+          ],
+          "max_waypoint_ik_error": 0.0004891829565275451,
+          "goal_source": "scene_goal",
+          "angle": 0.7062492137955987
+        }
+      ]
+    },
+    {
+      "seed": 100111,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100111/success.mp4",
+      "trace": "seed_100111/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.03159716885621835,
+            -0.10461869854904483,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004886441055043335,
+          "goal_source": "fixed_transfer",
+          "angle": -0.27829965900511144
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.0010858283643691968,
+            0.0008573447397984928,
+            0.02
+          ],
+          "target": [
+            0.009747438132762909,
+            0.17442411184310913,
+            0.05436984449625015
+          ],
+          "max_waypoint_ik_error": 0.0004900213925333591,
+          "goal_source": "scene_goal",
+          "angle": -0.2769857537810405
+        }
+      ]
+    },
+    {
+      "seed": 100112,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100112/success.mp4",
+      "trace": "seed_100112/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.043962233441495496,
+            -0.1155367092071935,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004889363211670712,
+          "goal_source": "fixed_transfer",
+          "angle": 0.6747415126458991
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.002915995916043704,
+            -0.003593270827786466,
+            0.02
+          ],
+          "target": [
+            -0.031559307128190994,
+            0.15850912034511566,
+            0.2072959691286087
+          ],
+          "max_waypoint_ik_error": 0.0004891708268479549,
+          "goal_source": "scene_goal",
+          "angle": 0.6723598379108497
+        }
+      ]
+    },
+    {
+      "seed": 100113,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100113/success.mp4",
+      "trace": "seed_100113/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.0413296910063429,
+            -0.17486772310390916,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004886597812571969,
+          "goal_source": "fixed_transfer",
+          "angle": -0.6435011087932845
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            2.9950666624825595e-05,
+            -0.00014040573749025953,
+            0.02
+          ],
+          "target": [
+            -0.006660990417003632,
+            0.18999190628528595,
+            0.18098483979701996
+          ],
+          "max_waypoint_ik_error": 0.0004945792891664091,
+          "goal_source": "scene_goal",
+          "angle": -0.6409750780313229
+        }
+      ]
+    },
+    {
+      "seed": 100114,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 83,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 75
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100114/success.mp4",
+      "trace": "seed_100114/actions.jsonl",
+      "frames": 84,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.00023720808228527184,
+            -0.1894848847123908,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004885746967011772,
+          "goal_source": "fixed_transfer",
+          "angle": 0.6947376268868113
+        },
+        {
+          "step": 52,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            8.21575607392877e-05,
+            -0.0007256043634805767,
+            0.02
+          ],
+          "target": [
+            0.03383471444249153,
+            0.185067817568779,
+            0.047473132610321045
+          ],
+          "max_waypoint_ik_error": 0.0004892102670420606,
+          "goal_source": "scene_goal",
+          "angle": 0.635936112677101
+        }
+      ]
+    },
+    {
+      "seed": 100115,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100115/success.mp4",
+      "trace": "seed_100115/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.049249762383492046,
+            -0.13446427318077542,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.000497288089305467,
+          "goal_source": "fixed_transfer",
+          "angle": 0.27829941870927866
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0012963807812396066,
+            -0.0008136774009959123,
+            0.02
+          ],
+          "target": [
+            -0.03908182308077812,
+            0.12902384996414185,
+            0.27290987968444824
+          ],
+          "max_waypoint_ik_error": 0.0004891342570673747,
+          "goal_source": "scene_goal",
+          "angle": 0.27732889098621905
+        }
+      ]
+    },
+    {
+      "seed": 100116,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100116/success.mp4",
+      "trace": "seed_100116/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.025940011808957684,
+            -0.17768526355949457,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004888031640431685,
+          "goal_source": "fixed_transfer",
+          "angle": 0.6610427110870849
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.001861957828541285,
+            -0.002594766838418982,
+            0.02
+          ],
+          "target": [
+            -0.031154979020357132,
+            0.16741617023944855,
+            0.10362902283668518
+          ],
+          "max_waypoint_ik_error": 0.0004891458930678345,
+          "goal_source": "scene_goal",
+          "angle": 0.65878361473096
+        }
+      ]
+    },
+    {
+      "seed": 100117,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 80,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 72
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100117/success.mp4",
+      "trace": "seed_100117/actions.jsonl",
+      "frames": 81,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.042846983839797216,
+            -0.10210937774683365,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004889844531532382,
+          "goal_source": "fixed_transfer",
+          "angle": 0.5880030803847263
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.003369631927694055,
+            -0.0011003518471068459,
+            0.02
+          ],
+          "target": [
+            0.023719150573015213,
+            0.108589306473732,
+            0.14461268484592438
+          ],
+          "max_waypoint_ik_error": 0.0004891693248680313,
+          "goal_source": "scene_goal",
+          "angle": 0.5859944712547343
+        }
+      ]
+    },
+    {
+      "seed": 100118,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100118/success.mp4",
+      "trace": "seed_100118/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.046878564606082924,
+            -0.14411077198726993,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004888682327351612,
+          "goal_source": "fixed_transfer",
+          "angle": 0.5667286601248192
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.002291210859677889,
+            -0.0030154092762451346,
+            0.02
+          ],
+          "target": [
+            0.01704474166035652,
+            0.1751868575811386,
+            0.13229408860206604
+          ],
+          "max_waypoint_ik_error": 0.0004890551389187355,
+          "goal_source": "scene_goal",
+          "angle": 0.5646753391780375
+        }
+      ]
+    },
+    {
+      "seed": 100119,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100119/success.mp4",
+      "trace": "seed_100119/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.013588045731093833,
+            -0.10564115479204553,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004889019416525984,
+          "goal_source": "fixed_transfer",
+          "angle": -0.16514923737065912
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            1.3991879696943418e-05,
+            -0.0002521601315797692,
+            0.02
+          ],
+          "target": [
+            0.04884478077292442,
+            0.1945614069700241,
+            0.2573550343513489
+          ],
+          "max_waypoint_ik_error": 0.0004942372203870481,
+          "goal_source": "scene_goal",
+          "angle": -0.1642869946616452
+        }
+      ]
+    },
+    {
+      "seed": 100120,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100120/success.mp4",
+      "trace": "seed_100120/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.021553299600106837,
+            -0.16274446579593602,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004889404147127933,
+          "goal_source": "fixed_transfer",
+          "angle": 0.1243554433345746
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0008724477640423842,
+            -0.001100994213274713,
+            0.02
+          ],
+          "target": [
+            -0.0454082190990448,
+            0.18252579867839813,
+            0.19467554986476898
+          ],
+          "max_waypoint_ik_error": 0.0004891092199284128,
+          "goal_source": "scene_goal",
+          "angle": 0.12400275445394404
+        }
+      ]
+    },
+    {
+      "seed": 100121,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100121/success.mp4",
+      "trace": "seed_100121/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.019200866538374082,
+            -0.1883740503379105,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004887289242016829,
+          "goal_source": "fixed_transfer",
+          "angle": 0.6857297521520209
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0017455057701460351,
+            -0.0037473257001082796,
+            0.02
+          ],
+          "target": [
+            0.02991320565342903,
+            0.17525695264339447,
+            0.19289720058441162
+          ],
+          "max_waypoint_ik_error": 0.0004891794396104655,
+          "goal_source": "scene_goal",
+          "angle": 0.6833997403100209
+        }
+      ]
+    },
+    {
+      "seed": 100122,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100122/success.mp4",
+      "trace": "seed_100122/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.016879119305806194,
+            -0.12779904617253263,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004995564028516797,
+          "goal_source": "fixed_transfer",
+          "angle": 0.0
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.001921498960222129,
+            -0.0009266136719312951,
+            0.02
+          ],
+          "target": [
+            0.04691389575600624,
+            0.14896976947784424,
+            0.11096321046352386
+          ],
+          "max_waypoint_ik_error": 0.0004892105809436014,
+          "goal_source": "scene_goal",
+          "angle": 0.00020571259451718227
+        }
+      ]
+    },
+    {
+      "seed": 100123,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100123/success.mp4",
+      "trace": "seed_100123/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.03802217071024361,
+            -0.17140835578507196,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004972623613207656,
+          "goal_source": "fixed_transfer",
+          "angle": 0.6747401174239172
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0005761865359719979,
+            -0.0027411544931436466,
+            0.02
+          ],
+          "target": [
+            0.011863548308610916,
+            0.1274637132883072,
+            0.3000260889530182
+          ],
+          "max_waypoint_ik_error": 0.00048910258859504,
+          "goal_source": "scene_goal",
+          "angle": 0.6723624949480707
+        }
+      ]
+    },
+    {
+      "seed": 100124,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100124/success.mp4",
+      "trace": "seed_100124/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.021098899132257744,
+            -0.1488979820983505,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.000492755323817804,
+          "goal_source": "fixed_transfer",
+          "angle": 0.3217499892566258
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0007331631917594271,
+            -0.001615754140834591,
+            0.02
+          ],
+          "target": [
+            -0.012899041175842285,
+            0.13708221912384033,
+            0.2368030548095703
+          ],
+          "max_waypoint_ik_error": 0.000489157786356549,
+          "goal_source": "scene_goal",
+          "angle": 0.32061221284168884
+        }
+      ]
+    },
+    {
+      "seed": 100125,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 80,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 72
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100125/success.mp4",
+      "trace": "seed_100125/actions.jsonl",
+      "frames": 81,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.01673724333786886,
+            -0.11035264375633799,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004888413259027706,
+          "goal_source": "fixed_transfer",
+          "angle": -0.24497825072733015
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.001120168471741758,
+            0.0001375354356562518,
+            0.02
+          ],
+          "target": [
+            0.005306582897901535,
+            0.10754433274269104,
+            0.23933525383472443
+          ],
+          "max_waypoint_ik_error": 0.0004892143938324804,
+          "goal_source": "scene_goal",
+          "angle": -0.24376756800366772
+        }
+      ]
+    },
+    {
+      "seed": 100126,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100126/success.mp4",
+      "trace": "seed_100126/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.01085078882375511,
+            -0.16879119305806195,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004889023104424971,
+          "goal_source": "fixed_transfer",
+          "angle": 0.5404189076962513
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0016476958404813072,
+            -0.001464818318814811,
+            0.02
+          ],
+          "target": [
+            -0.0037474408745765686,
+            0.19169215857982635,
+            0.283364474773407
+          ],
+          "max_waypoint_ik_error": 0.000489149076113609,
+          "goal_source": "scene_goal",
+          "angle": 0.538547902584624
+        }
+      ]
+    },
+    {
+      "seed": 100127,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100127/success.mp4",
+      "trace": "seed_100127/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.0040580353360333615,
+            -0.1153896085537149,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004969161515122463,
+          "goal_source": "fixed_transfer",
+          "angle": 0.11065640737148086
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0018550914210014764,
+            -0.0003874015322847951,
+            0.02
+          ],
+          "target": [
+            0.01983296498656273,
+            0.15980403125286102,
+            0.2964666783809662
+          ],
+          "max_waypoint_ik_error": 0.0004937388819501308,
+          "goal_source": "scene_goal",
+          "angle": 0.11037674039092804
+        }
+      ]
+    },
+    {
+      "seed": 100128,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100128/success.mp4",
+      "trace": "seed_100128/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.02828453425525825,
+            -0.10703769116108844,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004897134540673892,
+          "goal_source": "fixed_transfer",
+          "angle": -0.14189632799568885
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.00016801582323890119,
+            -0.00024701661014225017,
+            0.02
+          ],
+          "target": [
+            -0.010160285979509354,
+            0.1370989829301834,
+            0.178670272231102
+          ],
+          "max_waypoint_ik_error": 0.0004892866391388402,
+          "goal_source": "scene_goal",
+          "angle": -0.14109082570100195
+        }
+      ]
+    },
+    {
+      "seed": 100129,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100129/success.mp4",
+      "trace": "seed_100129/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.03264574852692533,
+            -0.11559245145082034,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004959943801574471,
+          "goal_source": "fixed_transfer",
+          "angle": -0.551654205717381
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.00021382823064273332,
+            0.00020282909001203067,
+            0.02
+          ],
+          "target": [
+            0.01071985810995102,
+            0.1383562684059143,
+            0.2950662076473236
+          ],
+          "max_waypoint_ik_error": 0.0004892255067511429,
+          "goal_source": "scene_goal",
+          "angle": -0.512395019292331
+        }
+      ]
+    },
+    {
+      "seed": 100130,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100130/success.mp4",
+      "trace": "seed_100130/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.00883119030713676,
+            -0.17855156793321983,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004888613465069917,
+          "goal_source": "fixed_transfer",
+          "angle": 0.4993463017136355
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.002324572330689786,
+            -0.00244976812027713,
+            0.02
+          ],
+          "target": [
+            -0.01043420284986496,
+            0.15432964265346527,
+            0.2801620066165924
+          ],
+          "max_waypoint_ik_error": 0.0004911787549144381,
+          "goal_source": "scene_goal",
+          "angle": 0.4976136748779576
+        }
+      ]
+    },
+    {
+      "seed": 100131,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100131/success.mp4",
+      "trace": "seed_100131/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.02967886301069219,
+            -0.17077315176264712,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004935524480326978,
+          "goal_source": "fixed_transfer",
+          "angle": 0.35876981062029945
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0011405954850201346,
+            -0.0019215760773280775,
+            0.02
+          ],
+          "target": [
+            0.016407940536737442,
+            0.17964521050453186,
+            0.03720873221755028
+          ],
+          "max_waypoint_ik_error": 0.0004890728157917992,
+          "goal_source": "scene_goal",
+          "angle": 0.35746412139490635
+        }
+      ]
+    },
+    {
+      "seed": 100132,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100132/success.mp4",
+      "trace": "seed_100132/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.02531871575226944,
+            -0.16879119305806195,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004887531995614642,
+          "goal_source": "fixed_transfer",
+          "angle": -0.7853981633974483
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            7.648633827117297e-05,
+            0.0032116753931939693,
+            0.02
+          ],
+          "target": [
+            -0.023574471473693848,
+            0.19201108813285828,
+            0.047073520720005035
+          ],
+          "max_waypoint_ik_error": 0.0004892096767587104,
+          "goal_source": "scene_goal",
+          "angle": -0.7825406681523432
+        }
+      ]
+    },
+    {
+      "seed": 100133,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100133/success.mp4",
+      "trace": "seed_100133/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.01986911117781337,
+            -0.10686899268780195,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004887242854500506,
+          "goal_source": "fixed_transfer",
+          "angle": -0.6435014555841856
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.002347176988264683,
+            -0.0009206071320831156,
+            0.02
+          ],
+          "target": [
+            0.023957084864377975,
+            0.15989546477794647,
+            0.15931715071201324
+          ],
+          "max_waypoint_ik_error": 0.000489203681058929,
+          "goal_source": "scene_goal",
+          "angle": -0.6408873607148013
+        }
+      ]
+    },
+    {
+      "seed": 100134,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100134/success.mp4",
+      "trace": "seed_100134/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.05027332243329722,
+            -0.17850465614402894,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.000488852528577576,
+          "goal_source": "fixed_transfer",
+          "angle": 0.2783001358419286
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.00021231828815650687,
+            -0.00039181969271518194,
+            0.02
+          ],
+          "target": [
+            -0.00521358847618103,
+            0.16528192162513733,
+            0.24760985374450684
+          ],
+          "max_waypoint_ik_error": 0.000499023297114329,
+          "goal_source": "scene_goal",
+          "angle": 0.2773376099396896
+        }
+      ]
+    },
+    {
+      "seed": 100135,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100135/success.mp4",
+      "trace": "seed_100135/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.00022808327936813845,
+            -0.11678526187731425,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004889446538140026,
+          "goal_source": "fixed_transfer",
+          "angle": 0.1651483722388456
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0020781696319926617,
+            -0.0013860296043748284,
+            0.02
+          ],
+          "target": [
+            0.026850078254938126,
+            0.1228424459695816,
+            0.19440366327762604
+          ],
+          "max_waypoint_ik_error": 0.0004890044000255812,
+          "goal_source": "scene_goal",
+          "angle": 0.1645996522173635
+        }
+      ]
+    },
+    {
+      "seed": 100136,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 80,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 72
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100136/success.mp4",
+      "trace": "seed_100136/actions.jsonl",
+      "frames": 81,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.0030955893896368815,
+            -0.14034436240898326,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004905180562969765,
+          "goal_source": "fixed_transfer",
+          "angle": 0.1651489795686829
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.002863727853191224,
+            -0.0015168822468942522,
+            0.02
+          ],
+          "target": [
+            0.03813563659787178,
+            0.1168588250875473,
+            0.11080881953239441
+          ],
+          "max_waypoint_ik_error": 0.0004892864698499151,
+          "goal_source": "scene_goal",
+          "angle": 0.16461015398651802
+        }
+      ]
+    },
+    {
+      "seed": 100137,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100137/success.mp4",
+      "trace": "seed_100137/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.0003687818533806846,
+            -0.10293425257183034,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004917235877280636,
+          "goal_source": "fixed_transfer",
+          "angle": -0.21866913309838276
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.00020620520487195718,
+            0.0005136976207464981,
+            0.02
+          ],
+          "target": [
+            0.02170601114630699,
+            0.1508728414773941,
+            0.07204889506101608
+          ],
+          "max_waypoint_ik_error": 0.0004921922701511893,
+          "goal_source": "scene_goal",
+          "angle": -0.21761204440521575
+        }
+      ]
+    },
+    {
+      "seed": 100138,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100138/success.mp4",
+      "trace": "seed_100138/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.0033468894054594967,
+            -0.139575855318136,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004889395872272807,
+          "goal_source": "fixed_transfer",
+          "angle": -0.17985335092630983
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0001074298092723757,
+            -0.00025551210815663583,
+            0.02
+          ],
+          "target": [
+            -0.033683642745018005,
+            0.13529984652996063,
+            0.16693362593650818
+          ],
+          "max_waypoint_ik_error": 0.0004892558653751313,
+          "goal_source": "scene_goal",
+          "angle": -0.178922112326505
+        }
+      ]
+    },
+    {
+      "seed": 100139,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100139/success.mp4",
+      "trace": "seed_100139/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.03503810260142054,
+            -0.16986699996327975,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004911013769573337,
+          "goal_source": "fixed_transfer",
+          "angle": -0.26625275886254807
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0009698174591692777,
+            -0.0009935986729508323,
+            0.02
+          ],
+          "target": [
+            -0.028359627351164818,
+            0.19653402268886566,
+            0.298430860042572
+          ],
+          "max_waypoint_ik_error": 0.000492834584155536,
+          "goal_source": "scene_goal",
+          "angle": -0.26491779463242016
+        }
+      ]
+    },
+    {
+      "seed": 100140,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100140/success.mp4",
+      "trace": "seed_100140/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.009088818815305127,
+            -0.15710559514806974,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004955826514672105,
+          "goal_source": "fixed_transfer",
+          "angle": -0.58800214116002
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0009205779287073841,
+            0.000756261231873329,
+            0.02
+          ],
+          "target": [
+            -0.036512553691864014,
+            0.16396580636501312,
+            0.02540500834584236
+          ],
+          "max_waypoint_ik_error": 0.0004892374899778419,
+          "goal_source": "scene_goal",
+          "angle": -0.5855858510488936
+        }
+      ]
+    },
+    {
+      "seed": 100141,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 80,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 72
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100141/success.mp4",
+      "trace": "seed_100141/actions.jsonl",
+      "frames": 81,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.030563895306533646,
+            -0.11177754796025635,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004971453922565449,
+          "goal_source": "fixed_transfer",
+          "angle": -0.41822503518784737
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.0016263956456807555,
+            0.00010504753774216724,
+            0.02
+          ],
+          "target": [
+            -0.045945700258016586,
+            0.10188181698322296,
+            0.23031359910964966
+          ],
+          "max_waypoint_ik_error": 0.0004892362456633672,
+          "goal_source": "scene_goal",
+          "angle": -0.41640382806692944
+        }
+      ]
+    },
+    {
+      "seed": 100142,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100142/success.mp4",
+      "trace": "seed_100142/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.021415838859387467,
+            -0.18902628977868463,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004886115944986621,
+          "goal_source": "fixed_transfer",
+          "angle": -0.4182235002973522
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.001022048583227117,
+            -0.0013371312342285863,
+            0.02
+          ],
+          "target": [
+            -0.04622136428952217,
+            0.1124306172132492,
+            0.21875295042991638
+          ],
+          "max_waypoint_ik_error": 0.0004989368445345023,
+          "goal_source": "scene_goal",
+          "angle": -0.416386399191147
+        }
+      ]
+    },
+    {
+      "seed": 100143,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100143/success.mp4",
+      "trace": "seed_100143/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.011931820414514155,
+            -0.1817623579596855,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004886512021207421,
+          "goal_source": "fixed_transfer",
+          "angle": -0.3805063771123649
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.00013349080193526559,
+            -0.00070274018570066,
+            0.02
+          ],
+          "target": [
+            0.03309892490506172,
+            0.13065192103385925,
+            0.1560945361852646
+          ],
+          "max_waypoint_ik_error": 0.0004892493205098409,
+          "goal_source": "scene_goal",
+          "angle": -0.3787978812731853
+        }
+      ]
+    },
+    {
+      "seed": 100144,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100144/success.mp4",
+      "trace": "seed_100144/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.021701724821750822,
+            -0.11212557824571259,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004907053507586464,
+          "goal_source": "fixed_transfer",
+          "angle": 0.0
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.00034986025631356197,
+            -0.000925182375108656,
+            0.02
+          ],
+          "target": [
+            0.03199412301182747,
+            0.13482055068016052,
+            0.09911482036113739
+          ],
+          "max_waypoint_ik_error": 0.0004892168994124709,
+          "goal_source": "scene_goal",
+          "angle": 0.0002274683261428434
+        }
+      ]
+    },
+    {
+      "seed": 100145,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100145/success.mp4",
+      "trace": "seed_100145/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.03588012322544697,
+            -0.14868097368058744,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004888715749235793,
+          "goal_source": "fixed_transfer",
+          "angle": 0.6435011087932847
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.003103869950487448,
+            -0.0023864947837701385,
+            0.02
+          ],
+          "target": [
+            -0.046175677329301834,
+            0.15874870121479034,
+            0.11703428626060486
+          ],
+          "max_waypoint_ik_error": 0.0004923377673349633,
+          "goal_source": "scene_goal",
+          "angle": 0.6413685264686289
+        }
+      ]
+    },
+    {
+      "seed": 100146,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 82,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 74
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100146/success.mp4",
+      "trace": "seed_100146/actions.jsonl",
+      "frames": 83,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.017120227505467336,
+            -0.16710328848619338,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004888812864976697,
+          "goal_source": "fixed_transfer",
+          "angle": -0.3217500282312251
+        },
+        {
+          "step": 51,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.000343100363875885,
+            -0.0006833504307064593,
+            0.02
+          ],
+          "target": [
+            0.025355655699968338,
+            0.12801006436347961,
+            0.1228533387184143
+          ],
+          "max_waypoint_ik_error": 0.0004892332594561338,
+          "goal_source": "scene_goal",
+          "angle": -0.32028518775024817
+        }
+      ]
+    },
+    {
+      "seed": 100147,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100147/success.mp4",
+      "trace": "seed_100147/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.0004637460321271214,
+            -0.1435651970773698,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004902410184175026,
+          "goal_source": "fixed_transfer",
+          "angle": 0.3947916695661853
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0033025680689386452,
+            -0.002133049152130034,
+            0.02
+          ],
+          "target": [
+            0.016666274517774582,
+            0.1268274039030075,
+            0.1240917295217514
+          ],
+          "max_waypoint_ik_error": 0.0004890647007125009,
+          "goal_source": "scene_goal",
+          "angle": 0.39342425515981927
+        }
+      ]
+    },
+    {
+      "seed": 100148,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100148/success.mp4",
+      "trace": "seed_100148/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            -0.001865359912470707,
+            -0.14156167734653688,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004947479973512072,
+          "goal_source": "fixed_transfer",
+          "angle": -0.2782992000941622
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            -0.0001732542465474208,
+            8.747823500397829e-05,
+            0.02
+          ],
+          "target": [
+            0.003586024045944214,
+            0.17810942232608795,
+            0.18476209044456482
+          ],
+          "max_waypoint_ik_error": 0.0004892300363109214,
+          "goal_source": "scene_goal",
+          "angle": -0.2370378977979708
+        }
+      ]
+    },
+    {
+      "seed": 100149,
+      "task": "TwoRobotPickCube-v1",
+      "success": true,
+      "steps": 81,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 73
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "success": true,
+        "is_obj_placed": true,
+        "is_right_arm_static": true
+      },
+      "termination": "task_success",
+      "video": "seed_100149/success.mp4",
+      "trace": "seed_100149/actions.jsonl",
+      "frames": 82,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-0",
+          "color": "red",
+          "detected": [
+            0.021098899132257744,
+            -0.11755104624471044,
+            0.02
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.021
+          ],
+          "max_waypoint_ik_error": 0.0004888078761988305,
+          "goal_source": "fixed_transfer",
+          "angle": -0.7853981633974483
+        },
+        {
+          "step": 50,
+          "arm": "panda_wristcam-1",
+          "color": "red",
+          "detected": [
+            0.002818578590910642,
+            0.0004446090724777741,
+            0.02
+          ],
+          "target": [
+            -0.011755675077438354,
+            0.14360813796520233,
+            0.08473561704158783
+          ],
+          "max_waypoint_ik_error": 0.0004892024183445686,
+          "goal_source": "scene_goal",
+          "angle": -0.7824465004759339
+        }
+      ]
+    }
+  ]
+}

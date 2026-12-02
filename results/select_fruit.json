@@ -1,0 +1,942 @@
+{
+  "status": "completed",
+  "task": "select_fruit",
+  "sha256": "94b2cc4047e38b20b9abb929e9600b00da12104161c749c7e505c8587fb23e24",
+  "device": "cpu",
+  "protocol": "First official track-1 fixed cases; 500-step LeRobot horizon; native contain predicate.",
+  "recovery": "RGB hue/shape contour from calibrated forward camera and fruit-specific grasp height; destination from native plate annotated place point.",
+  "render_settings": {
+    "backend": "osmesa",
+    "texture_max_pixels": 512,
+    "shadow_size": 512,
+    "offscreen_size": [
+      480,
+      480
+    ],
+    "arena": "32M"
+  },
+  "policy_protocol": {
+    "model_window": 16,
+    "chunk_refresh_steps": 4,
+    "observation_cameras": [
+      "forward",
+      "right",
+      "Franka_wrist_cam"
+    ],
+    "model_input_size": [
+      224,
+      224
+    ],
+    "visual_locator_size": [
+      448,
+      448
+    ]
+  },
+  "requested_cases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "trials": [
+    {
+      "case": 0,
+      "seed": 42000,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 98,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 82
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_00/rollout.mp4",
+      "frames": 99,
+      "decoded": true
+    },
+    {
+      "case": 1,
+      "seed": 42001,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 105,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 89
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_01/rollout.mp4",
+      "frames": 106,
+      "decoded": true
+    },
+    {
+      "case": 2,
+      "seed": 42002,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 105,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 89
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_02/rollout.mp4",
+      "frames": 106,
+      "decoded": true
+    },
+    {
+      "case": 3,
+      "seed": 42003,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_03/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 4,
+      "seed": 42004,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_04/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 5,
+      "seed": 42005,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 100,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 84
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_05/rollout.mp4",
+      "frames": 101,
+      "decoded": true
+    },
+    {
+      "case": 6,
+      "seed": 42006,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_06/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 7,
+      "seed": 42007,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_07/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 8,
+      "seed": 42008,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_08/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 9,
+      "seed": 42009,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 91,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 75
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_09/rollout.mp4",
+      "frames": 92,
+      "decoded": true
+    },
+    {
+      "case": 10,
+      "seed": 42010,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 82,
+        "rgb_ik": 418
+      },
+      "policy_refreshes": 21,
+      "visual_attempts": 5,
+      "video": "case_10/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 11,
+      "seed": 42011,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_11/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 12,
+      "seed": 42012,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 112,
+        "rgb_ik": 388
+      },
+      "policy_refreshes": 28,
+      "visual_attempts": 7,
+      "video": "case_12/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 13,
+      "seed": 42013,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_13/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 14,
+      "seed": 42014,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 103,
+        "rgb_ik": 397
+      },
+      "policy_refreshes": 26,
+      "visual_attempts": 6,
+      "video": "case_14/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 15,
+      "seed": 42015,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 91,
+        "rgb_ik": 409
+      },
+      "policy_refreshes": 23,
+      "visual_attempts": 5,
+      "video": "case_15/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 16,
+      "seed": 42016,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_16/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 17,
+      "seed": 42017,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_17/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 18,
+      "seed": 42018,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 258,
+        "rgb_ik": 242
+      },
+      "policy_refreshes": 65,
+      "visual_attempts": 16,
+      "video": "case_18/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 19,
+      "seed": 42019,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 108,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 92
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_19/rollout.mp4",
+      "frames": 109,
+      "decoded": true
+    },
+    {
+      "case": 20,
+      "seed": 42020,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_20/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 21,
+      "seed": 42021,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 94,
+        "rgb_ik": 406
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 5,
+      "video": "case_21/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 22,
+      "seed": 42022,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_22/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 23,
+      "seed": 42023,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 104,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 88
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_23/rollout.mp4",
+      "frames": 105,
+      "decoded": true
+    },
+    {
+      "case": 24,
+      "seed": 42024,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 108,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 92
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_24/rollout.mp4",
+      "frames": 109,
+      "decoded": true
+    },
+    {
+      "case": 25,
+      "seed": 42025,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_25/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 26,
+      "seed": 42026,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_26/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 27,
+      "seed": 42027,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 112,
+        "rgb_ik": 388
+      },
+      "policy_refreshes": 28,
+      "visual_attempts": 7,
+      "video": "case_27/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 28,
+      "seed": 42028,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 84,
+        "rgb_ik": 416
+      },
+      "policy_refreshes": 21,
+      "visual_attempts": 5,
+      "video": "case_28/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 29,
+      "seed": 42029,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_29/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 30,
+      "seed": 42030,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 271,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 48,
+        "rgb_ik": 223
+      },
+      "policy_refreshes": 12,
+      "visual_attempts": 3,
+      "video": "case_30/rollout.mp4",
+      "frames": 272,
+      "decoded": true
+    },
+    {
+      "case": 31,
+      "seed": 42031,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_31/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 32,
+      "seed": 42032,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 86,
+        "rgb_ik": 414
+      },
+      "policy_refreshes": 22,
+      "visual_attempts": 5,
+      "video": "case_32/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 33,
+      "seed": 42033,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_33/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 34,
+      "seed": 42034,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 107,
+        "rgb_ik": 393
+      },
+      "policy_refreshes": 27,
+      "visual_attempts": 6,
+      "video": "case_34/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 35,
+      "seed": 42035,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 112,
+        "rgb_ik": 388
+      },
+      "policy_refreshes": 28,
+      "visual_attempts": 7,
+      "video": "case_35/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 36,
+      "seed": 42036,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 122,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 24,
+        "rgb_ik": 98
+      },
+      "policy_refreshes": 6,
+      "visual_attempts": 1,
+      "video": "case_36/rollout.mp4",
+      "frames": 123,
+      "decoded": true
+    },
+    {
+      "case": 37,
+      "seed": 42037,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_37/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 38,
+      "seed": 42038,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 354,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 64,
+        "rgb_ik": 290
+      },
+      "policy_refreshes": 16,
+      "visual_attempts": 4,
+      "video": "case_38/rollout.mp4",
+      "frames": 355,
+      "decoded": true
+    },
+    {
+      "case": 39,
+      "seed": 42039,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 85,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 69
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_39/rollout.mp4",
+      "frames": 86,
+      "decoded": true
+    },
+    {
+      "case": 40,
+      "seed": 42040,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_40/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 41,
+      "seed": 42041,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_41/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 42,
+      "seed": 42042,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_42/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 43,
+      "seed": 42043,
+      "instruction": "Put the apple into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 240,
+        "rgb_ik": 260
+      },
+      "policy_refreshes": 60,
+      "visual_attempts": 15,
+      "video": "case_43/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 44,
+      "seed": 42044,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_44/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 45,
+      "seed": 42045,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 96,
+        "rgb_ik": 404
+      },
+      "policy_refreshes": 24,
+      "visual_attempts": 6,
+      "video": "case_45/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 46,
+      "seed": 42046,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 90,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 74
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_46/rollout.mp4",
+      "frames": 91,
+      "decoded": true
+    },
+    {
+      "case": 47,
+      "seed": 42047,
+      "instruction": "Put the banana into the plate_seen",
+      "steps": 108,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 92
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_47/rollout.mp4",
+      "frames": 109,
+      "decoded": true
+    },
+    {
+      "case": 48,
+      "seed": 42048,
+      "instruction": "Put the orange into the plate_seen",
+      "steps": 500,
+      "success": false,
+      "termination": "step_limit",
+      "action_counts": {
+        "smolvla": 80,
+        "rgb_ik": 420
+      },
+      "policy_refreshes": 20,
+      "visual_attempts": 5,
+      "video": "case_48/rollout.mp4",
+      "frames": 501,
+      "decoded": true
+    },
+    {
+      "case": 49,
+      "seed": 42049,
+      "instruction": "Put the pear into the plate_seen",
+      "steps": 97,
+      "success": true,
+      "termination": "official_success",
+      "action_counts": {
+        "smolvla": 16,
+        "rgb_ik": 81
+      },
+      "policy_refreshes": 4,
+      "visual_attempts": 1,
+      "video": "case_49/rollout.mp4",
+      "frames": 98,
+      "decoded": true
+    }
+  ],
+  "completed": 50,
+  "successes": 15,
+  "success_rate": 0.3
+}

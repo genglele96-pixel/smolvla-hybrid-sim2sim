@@ -1,0 +1,3160 @@
+{
+  "task": "TwoRobotStackCube-v1",
+  "requested_seeds": [
+    100100,
+    100101,
+    100102,
+    100103,
+    100104,
+    100105,
+    100106,
+    100107,
+    100108,
+    100109,
+    100110,
+    100111,
+    100112,
+    100113,
+    100114,
+    100115,
+    100116,
+    100117,
+    100118,
+    100119,
+    100120,
+    100121,
+    100122,
+    100123,
+    100124,
+    100125,
+    100126,
+    100127,
+    100128,
+    100129,
+    100130,
+    100131,
+    100132,
+    100133,
+    100134,
+    100135,
+    100136,
+    100137,
+    100138,
+    100139,
+    100140,
+    100141,
+    100142,
+    100143,
+    100144,
+    100145,
+    100146,
+    100147,
+    100148,
+    100149
+  ],
+  "completed": 50,
+  "successes": 42,
+  "adapter_sha256": "826514c1e66230dd2e06453648143cb4d085ddce2ea3c01035aa800fa7196639",
+  "trials": [
+    {
+      "seed": 100100,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100100/success.mp4",
+      "trace": "seed_100100/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.008777140567276813,
+            0.10614554391055302,
+            0.02
+          ],
+          "target": [
+            0.02878661811332605,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009346962194428484,
+          "goal_source": "rgb",
+          "angle": 0.6435007497630176
+        },
+        {
+          "step": 55,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.032070297246183654,
+            -0.14443713086579796,
+            0.02
+          ],
+          "target": [
+            0.028700338278510283,
+            -0.04913765240571584,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004942082993994316,
+          "goal_source": "rgb",
+          "angle": 0.46364682649880296
+        }
+      ]
+    },
+    {
+      "seed": 100101,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100101/success.mp4",
+      "trace": "seed_100101/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.026607483783633826,
+            0.17261603080986637,
+            0.02
+          ],
+          "target": [
+            -0.05356200685805801,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010594136622593269,
+          "goal_source": "rgb",
+          "angle": -0.3805063771123647
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.043403449643501645,
+            -0.12779904617253263,
+            0.02
+          ],
+          "target": [
+            -0.05364669876386122,
+            -0.05245592962073432,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004888790577095034,
+          "goal_source": "rgb",
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 100102,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100102/success.mp4",
+      "trace": "seed_100102/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.011908088568217581,
+            0.13264019564279272,
+            0.02
+          ],
+          "target": [
+            -0.04903270849966283,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.01031054385781937,
+          "goal_source": "rgb",
+          "angle": 0.12435522400220955
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.027143492367895008,
+            -0.18938506378370457,
+            0.02
+          ],
+          "target": [
+            -0.04663324996268434,
+            -0.054160156746091107,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004885498086158351,
+          "goal_source": "rgb",
+          "angle": -0.6202489028440457
+        }
+      ]
+    },
+    {
+      "seed": 100103,
+      "task": "TwoRobotStackCube-v1",
+      "success": false,
+      "steps": 100,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 92
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": false,
+        "success": false
+      },
+      "termination": "step_limit",
+      "video": "seed_100103/failure.mp4",
+      "trace": "seed_100103/actions.jsonl",
+      "frames": 101,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.015413778979283286,
+            0.15465725967180674,
+            0.02
+          ],
+          "target": [
+            0.02046279372110235,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009095395845483028,
+          "goal_source": "rgb",
+          "angle": 0.6610436950161038
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.002281899806925735,
+            -0.16087505859184884,
+            0.02
+          ],
+          "target": [
+            0.07284009143710743,
+            -0.03280831547868428,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004889722737526666,
+          "goal_source": "rgb",
+          "angle": 0.4324082717910125
+        }
+      ]
+    },
+    {
+      "seed": 100104,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 90,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 82
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100104/success.mp4",
+      "trace": "seed_100104/actions.jsonl",
+      "frames": 91,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.03858084412755702,
+            0.18567031236386813,
+            0.02
+          ],
+          "target": [
+            0.04825375893713191,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010263014181438813,
+          "goal_source": "rgb",
+          "angle": 0.0
+        },
+        {
+          "step": 55,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.04581475240147396,
+            -0.1808477068479235,
+            0.02
+          ],
+          "target": [
+            0.04737183976364122,
+            -0.056322395709256526,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.00049709787254181,
+          "goal_source": "rgb",
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 100105,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100105/success.mp4",
+      "trace": "seed_100105/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.03321229576611079,
+            0.16346815833052095,
+            0.02
+          ],
+          "target": [
+            -0.02999383867596878,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00938962490341779,
+          "goal_source": "rgb",
+          "angle": 0.2782995379036106
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.016808218115397677,
+            -0.14134492648369487,
+            0.02
+          ],
+          "target": [
+            -0.028142187773933063,
+            -0.05476222038825593,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004966203692815331,
+          "goal_source": "rgb",
+          "angle": -0.24497907002774033
+        }
+      ]
+    },
+    {
+      "seed": 100106,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100106/success.mp4",
+      "trace": "seed_100106/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.0361695413695847,
+            0.12779904617253263,
+            0.02
+          ],
+          "target": [
+            -0.023771122405589304,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00918506228202842,
+          "goal_source": "rgb",
+          "angle": 0.0
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.04642640854540297,
+            -0.12904583275176618,
+            0.02
+          ],
+          "target": [
+            -0.02350268568105774,
+            -0.05500109525940546,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004966141854268845,
+          "goal_source": "rgb",
+          "angle": 0.2110925573516148
+        }
+      ]
+    },
+    {
+      "seed": 100107,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100107/success.mp4",
+      "trace": "seed_100107/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.0006597085334845523,
+            0.19340468664294164,
+            0.02
+          ],
+          "target": [
+            -0.044334947797726745,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010041195595470183,
+          "goal_source": "rgb",
+          "angle": -0.2782998801470309
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.02893563309566776,
+            -0.1892872665008266,
+            0.02
+          ],
+          "target": [
+            -0.043428103894440226,
+            -0.0526805275737839,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004889090298743113,
+          "goal_source": "rgb",
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 100108,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100108/success.mp4",
+      "trace": "seed_100108/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.013503346955629165,
+            0.135515207639332,
+            0.02
+          ],
+          "target": [
+            -0.05157348328140647,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010466712352297134,
+          "goal_source": "rgb",
+          "angle": -0.4636476090008059
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.006992800074255798,
+            -0.1439548408793554,
+            0.02
+          ],
+          "target": [
+            -0.05219408868515888,
+            -0.053658143525144544,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004906087560295455,
+          "goal_source": "rgb",
+          "angle": -0.46364760900080615
+        }
+      ]
+    },
+    {
+      "seed": 100109,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100109/success.mp4",
+      "trace": "seed_100109/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.01784366248513121,
+            0.11164328825927,
+            0.02
+          ],
+          "target": [
+            -0.02672583785941751,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009276534408142648,
+          "goal_source": "rgb",
+          "angle": -0.4636476090008059
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.027729981716681604,
+            -0.1362386058254357,
+            0.02
+          ],
+          "target": [
+            -0.028271321310900266,
+            -0.05500914287073595,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004897495846771709,
+          "goal_source": "rgb",
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 100110,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100110/success.mp4",
+      "trace": "seed_100110/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.034963889990598546,
+            0.13382728467068333,
+            0.02
+          ],
+          "target": [
+            0.030271484017424636,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009400067507250963,
+          "goal_source": "rgb",
+          "angle": -0.46364835333197973
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.03665183135602729,
+            -0.1642097325353386,
+            0.02
+          ],
+          "target": [
+            0.03790391528846164,
+            -0.053577665066744204,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004887250527871917,
+          "goal_source": "rgb",
+          "angle": -0.32175003714982253
+        }
+      ]
+    },
+    {
+      "seed": 100111,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100111/success.mp4",
+      "trace": "seed_100111/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.02965903128177149,
+            0.15818145724362775,
+            0.02
+          ],
+          "target": [
+            -0.02840004226976157,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.0093335808135723,
+          "goal_source": "rgb",
+          "angle": 0.46364760900080615
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.015567097744427185,
+            -0.13882721674976956,
+            0.02
+          ],
+          "target": [
+            -0.02541775787488767,
+            -0.053436515224402896,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004890195857705451,
+          "goal_source": "rgb",
+          "angle": 0.5404195002705845
+        }
+      ]
+    },
+    {
+      "seed": 100112,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100112/success.mp4",
+      "trace": "seed_100112/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.03379127922862684,
+            0.11784002286612637,
+            0.02
+          ],
+          "target": [
+            0.034759658907890595,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009578556144510718,
+          "goal_source": "rgb",
+          "angle": -0.3587706702705722
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.04303945095294043,
+            -0.16390037228159973,
+            0.02
+          ],
+          "target": [
+            0.04135856786011842,
+            -0.053649612798830994,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.000499602741763525,
+          "goal_source": "rgb",
+          "angle": 0.5070981744725733
+        }
+      ]
+    },
+    {
+      "seed": 100113,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100113/success.mp4",
+      "trace": "seed_100113/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.01373705964970021,
+            0.14237888071424235,
+            0.02
+          ],
+          "target": [
+            0.04015552287361353,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009825895544322111,
+          "goal_source": "rgb",
+          "angle": 0.06656853145744313
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.049408931324699756,
+            -0.1753426543783218,
+            0.02
+          ],
+          "target": [
+            0.042102807268703205,
+            -0.05470649113173197,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004886948878119397,
+          "goal_source": "rgb",
+          "angle": -0.2782998801470309
+        }
+      ]
+    },
+    {
+      "seed": 100114,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100114/success.mp4",
+      "trace": "seed_100114/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.039362891248539394,
+            0.18218368101696003,
+            0.02
+          ],
+          "target": [
+            0.048188738884965776,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010259318309200674,
+          "goal_source": "rgb",
+          "angle": 0.6202490763510682
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.01929042206377851,
+            -0.1808477068479235,
+            0.02
+          ],
+          "target": [
+            0.046026536133695777,
+            -0.04635241669594188,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004892077957793942,
+          "goal_source": "rgb",
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 100115,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 90,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 82
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100115/success.mp4",
+      "trace": "seed_100115/actions.jsonl",
+      "frames": 91,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.021433168626217986,
+            0.11059161792951044,
+            0.02
+          ],
+          "target": [
+            0.011239817470318745,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.008920096025467067,
+          "goal_source": "rgb",
+          "angle": 0.6857294478534592
+        },
+        {
+          "step": 55,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.045043117858013945,
+            -0.18629727462881945,
+            0.02
+          ],
+          "target": [
+            0.025472635450608648,
+            -0.05013549622763232,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004888523065258496,
+          "goal_source": "rgb",
+          "angle": 0.6435017795090618
+        }
+      ]
+    },
+    {
+      "seed": 100116,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100116/success.mp4",
+      "trace": "seed_100116/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.008814927553550582,
+            0.11834718529923019,
+            0.02
+          ],
+          "target": [
+            -0.027075020503285925,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009289571192503572,
+          "goal_source": "rgb",
+          "angle": -0.5070994166024769
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.008772136643096453,
+            -0.13586445211227316,
+            0.02
+          ],
+          "target": [
+            -0.02614552960033727,
+            -0.05307556808151703,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004958051256040869,
+          "goal_source": "rgb",
+          "angle": 0.38050590761160374
+        }
+      ]
+    },
+    {
+      "seed": 100117,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100117/success.mp4",
+      "trace": "seed_100117/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.016246454039031688,
+            0.17210971462864602,
+            0.02
+          ],
+          "target": [
+            0.018302458658422165,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009044323986565142,
+          "goal_source": "rgb",
+          "angle": 0.09966902017292711
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.025559823951930582,
+            -0.17047917121705083,
+            0.02
+          ],
+          "target": [
+            0.01028886363988923,
+            -0.05597196423487291,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004915551427289216,
+          "goal_source": "rgb",
+          "angle": 0.08314077182437851
+        }
+      ]
+    },
+    {
+      "seed": 100118,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100118/success.mp4",
+      "trace": "seed_100118/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.007639741242368396,
+            0.16561590881714078,
+            0.02
+          ],
+          "target": [
+            -0.019812864751534716,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009079757948327308,
+          "goal_source": "rgb",
+          "angle": -0.09966881481870526
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.036389382891479305,
+            -0.15477016071112615,
+            0.02
+          ],
+          "target": [
+            -0.017941601082945464,
+            -0.05462783251819265,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004888975428994666,
+          "goal_source": "rgb",
+          "angle": -0.0767726996824436
+        }
+      ]
+    },
+    {
+      "seed": 100119,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100119/success.mp4",
+      "trace": "seed_100119/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.003914246102968241,
+            0.19693407210674374,
+            0.02
+          ],
+          "target": [
+            -0.051748877349441946,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010476373070166306,
+          "goal_source": "rgb",
+          "angle": -0.35877123194389426
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.012056513789861566,
+            -0.13262165168847725,
+            0.02
+          ],
+          "target": [
+            -0.051874305778328904,
+            -0.052531126650125264,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004935906033372847,
+          "goal_source": "rgb",
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 100120,
+      "task": "TwoRobotStackCube-v1",
+      "success": false,
+      "steps": 100,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 92
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": false,
+        "cubeB_placed": true,
+        "success": false
+      },
+      "termination": "step_limit",
+      "video": "seed_100120/failure.mp4",
+      "trace": "seed_100120/actions.jsonl",
+      "frames": 101,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.02652433033769545,
+            0.10489166997179564,
+            0.02
+          ],
+          "target": [
+            -0.024339528578214774,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009202883934762509,
+          "goal_source": "rgb",
+          "angle": 0.0
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.05143493192078415,
+            -0.1474419505425455,
+            0.02
+          ],
+          "target": [
+            -0.024077970097412218,
+            -0.05717974826703331,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004888472813260716,
+          "goal_source": "rgb",
+          "angle": -0.12435629316879382
+        }
+      ]
+    },
+    {
+      "seed": 100121,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100121/success.mp4",
+      "trace": "seed_100121/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.009645211031889252,
+            0.1784364040899512,
+            0.02
+          ],
+          "target": [
+            -0.006069427495577517,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.008861911383752587,
+          "goal_source": "rgb",
+          "angle": -0.46364724569630456
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.04943166974487228,
+            -0.12177075248404168,
+            0.02
+          ],
+          "target": [
+            -0.005948128254049216,
+            -0.05428738650708284,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004887386284990931,
+          "goal_source": "rgb",
+          "angle": -0.5880026035475678
+        }
+      ]
+    },
+    {
+      "seed": 100122,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100122/success.mp4",
+      "trace": "seed_100122/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.023630774386840706,
+            0.1950743784025361,
+            0.02
+          ],
+          "target": [
+            0.009458893087189417,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.008894084659719302,
+          "goal_source": "rgb",
+          "angle": 0.46364760900080637
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.035301470904972265,
+            -0.18200515866311356,
+            0.02
+          ],
+          "target": [
+            0.012672847410264598,
+            -0.05311250249786565,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.000488958148301622,
+          "goal_source": "rgb",
+          "angle": -0.6435007697088528
+        }
+      ]
+    },
+    {
+      "seed": 100123,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100123/success.mp4",
+      "trace": "seed_100123/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.033953759590248024,
+            0.16031905270764626,
+            0.02
+          ],
+          "target": [
+            -0.04548625244944672,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.01010436856690272,
+          "goal_source": "rgb",
+          "angle": -0.16514881126358194
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.009838119667754257,
+            -0.10836398862380556,
+            0.02
+          ],
+          "target": [
+            -0.04497022231074853,
+            -0.053456856885442175,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.00048888660184534,
+          "goal_source": "rgb",
+          "angle": 0.643502267689104
+        }
+      ]
+    },
+    {
+      "seed": 100124,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100124/success.mp4",
+      "trace": "seed_100124/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.045148089885121104,
+            0.13625277134609337,
+            0.02
+          ],
+          "target": [
+            -0.04670783192454759,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010174171877857642,
+          "goal_source": "rgb",
+          "angle": -0.5667294174203459
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.042448546376935854,
+            -0.15329135394158847,
+            0.02
+          ],
+          "target": [
+            -0.04858265279461978,
+            -0.053966573951577404,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004921350691526038,
+          "goal_source": "rgb",
+          "angle": 0.6055439166713197
+        }
+      ]
+    },
+    {
+      "seed": 100125,
+      "task": "TwoRobotStackCube-v1",
+      "success": false,
+      "steps": 100,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 92
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": false,
+        "cubeB_placed": true,
+        "success": false
+      },
+      "termination": "step_limit",
+      "video": "seed_100125/failure.mp4",
+      "trace": "seed_100125/actions.jsonl",
+      "frames": 101,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.00482256872238448,
+            0.154323358113448,
+            0.02
+          ],
+          "target": [
+            0.007226830159223969,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.0088712937755232,
+          "goal_source": "rgb",
+          "angle": -0.7853981633974483
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.03882195232721816,
+            -0.1936275452367685,
+            0.02
+          ],
+          "target": [
+            0.004466979015557648,
+            -0.054036839181156565,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004880543507688407,
+          "goal_source": "rgb",
+          "angle": -0.46364760900080615
+        }
+      ]
+    },
+    {
+      "seed": 100126,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100126/success.mp4",
+      "trace": "seed_100126/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.03231147903296509,
+            0.14516041867122126,
+            0.02
+          ],
+          "target": [
+            0.015890847391796338,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.008994217957506613,
+          "goal_source": "rgb",
+          "angle": 0.46364760900080615
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.018796321344527862,
+            -0.14529081504839186,
+            0.02
+          ],
+          "target": [
+            0.0069556017849444285,
+            -0.0423832378076701,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004888658934267333,
+          "goal_source": "rgb",
+          "angle": -0.6947376268868113
+        }
+      ]
+    },
+    {
+      "seed": 100127,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100127/success.mp4",
+      "trace": "seed_100127/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.023877732762565655,
+            0.1684971205285653,
+            0.02
+          ],
+          "target": [
+            0.04865744732666507,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010287515140848044,
+          "goal_source": "rgb",
+          "angle": 0.6747410784627035
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.038595046441774805,
+            -0.1903085453499025,
+            0.02
+          ],
+          "target": [
+            0.052129767252570694,
+            -0.052565731006001634,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004892821506175096,
+          "goal_source": "rgb",
+          "angle": 0.7086265684144855
+        }
+      ]
+    },
+    {
+      "seed": 100128,
+      "task": "TwoRobotStackCube-v1",
+      "success": false,
+      "steps": 100,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 92
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": false,
+        "success": false
+      },
+      "termination": "step_limit",
+      "video": "seed_100128/failure.mp4",
+      "trace": "seed_100128/actions.jsonl",
+      "frames": 101,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.027915458053396368,
+            0.13892812308848015,
+            0.02
+          ],
+          "target": [
+            0.00046958503091372276,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00883955127870878,
+          "goal_source": "rgb",
+          "angle": 0.5880021032596525
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.008439559652903095,
+            -0.13985555996239418,
+            0.02
+          ],
+          "target": [
+            0.004390118842176124,
+            -0.05189893778008078,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004921628624967396,
+          "goal_source": "rgb",
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 100129,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100129/success.mp4",
+      "trace": "seed_100129/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.015008277152873178,
+            0.1596032891852736,
+            0.02
+          ],
+          "target": [
+            0.049181876352342606,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010318394640341913,
+          "goal_source": "rgb",
+          "angle": 0.38050604896636386
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.0065105468813733665,
+            -0.1521532555390372,
+            0.02
+          ],
+          "target": [
+            0.05429065025612586,
+            -0.05336946287659872,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004890379152081008,
+          "goal_source": "rgb",
+          "angle": 0.3217511412728
+        }
+      ]
+    },
+    {
+      "seed": 100130,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100130/success.mp4",
+      "trace": "seed_100130/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.01840480107097465,
+            0.13867121205473473,
+            0.02
+          ],
+          "target": [
+            -0.056579036371259966,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.01079924362652572,
+          "goal_source": "rgb",
+          "angle": -0.06656883695754345
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.047481022359974506,
+            -0.11696172379179232,
+            0.02
+          ],
+          "target": [
+            -0.055391897778356874,
+            -0.05440891004656354,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004890886444076601,
+          "goal_source": "rgb",
+          "angle": 0.5585993153435627
+        }
+      ]
+    },
+    {
+      "seed": 100131,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100131/success.mp4",
+      "trace": "seed_100131/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.02905613200515811,
+            0.1648125582248317,
+            0.02
+          ],
+          "target": [
+            -0.039875509788464346,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00981196199459316,
+          "goal_source": "rgb",
+          "angle": 0.3217505543966417
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.007559788836163046,
+            -0.14995697434657987,
+            0.02
+          ],
+          "target": [
+            -0.037557966531122526,
+            -0.05415233797419268,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004888484721073319,
+          "goal_source": "rgb",
+          "angle": -0.16514922237108198
+        }
+      ]
+    },
+    {
+      "seed": 100132,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100132/success.mp4",
+      "trace": "seed_100132/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.03787161146211093,
+            0.1258132241441317,
+            0.02
+          ],
+          "target": [
+            0.012529280204748094,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.008936314415298727,
+          "goal_source": "rgb",
+          "angle": -0.2449784569269271
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.01979029937197266,
+            -0.1419434105330903,
+            0.02
+          ],
+          "target": [
+            0.024849960212534,
+            -0.042404215406237664,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004925382454110577,
+          "goal_source": "rgb",
+          "angle": -0.3529898816109034
+        }
+      ]
+    },
+    {
+      "seed": 100133,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100133/success.mp4",
+      "trace": "seed_100133/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.03790571909236973,
+            0.17250458311617287,
+            0.02
+          ],
+          "target": [
+            -0.03702057781885503,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009679588256399644,
+          "goal_source": "rgb",
+          "angle": 0.6435011087932849
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.04553453264737366,
+            -0.127792496918826,
+            0.02
+          ],
+          "target": [
+            -0.031544245831599135,
+            -0.05262299761279324,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004889066908729055,
+          "goal_source": "rgb",
+          "angle": 0.29849893158617946
+        }
+      ]
+    },
+    {
+      "seed": 100134,
+      "task": "TwoRobotStackCube-v1",
+      "success": false,
+      "steps": 100,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 92
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": false,
+        "success": false
+      },
+      "termination": "step_limit",
+      "video": "seed_100134/failure.mp4",
+      "trace": "seed_100134/actions.jsonl",
+      "frames": 101,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.04601722736297789,
+            0.14372773262933122,
+            0.02
+          ],
+          "target": [
+            0.004790217043699559,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.008853767264582986,
+          "goal_source": "rgb",
+          "angle": 0.3487714779507065
+        },
+        {
+          "step": 55,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.009645211031889254,
+            -0.11694822055521736,
+            0.02
+          ],
+          "target": [
+            0.05076649042666265,
+            -0.03378239712137441,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004894613510329523,
+          "goal_source": "rgb",
+          "angle": -0.46364878275381094
+        }
+      ]
+    },
+    {
+      "seed": 100135,
+      "task": "TwoRobotStackCube-v1",
+      "success": false,
+      "steps": 100,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 92
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": false,
+        "cubeB_placed": false,
+        "success": false
+      },
+      "termination": "step_limit",
+      "video": "seed_100135/failure.mp4",
+      "trace": "seed_100135/actions.jsonl",
+      "frames": 101,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.04762595219340428,
+            0.1753649880693327,
+            0.02
+          ],
+          "target": [
+            0.03794114418023489,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00971964795181945,
+          "goal_source": "rgb",
+          "angle": 0.7378157643725987
+        },
+        {
+          "step": 55,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.03146750835025072,
+            -0.1322600077857656,
+            0.02
+          ],
+          "target": [
+            0.061373779439519216,
+            -0.053443272526354675,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004975254967488096,
+          "goal_source": "rgb",
+          "angle": 0.32175055439664213
+        }
+      ]
+    },
+    {
+      "seed": 100136,
+      "task": "TwoRobotStackCube-v1",
+      "success": false,
+      "steps": 100,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 92
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": false,
+        "cubeB_placed": false,
+        "success": false
+      },
+      "termination": "step_limit",
+      "video": "seed_100136/failure.mp4",
+      "trace": "seed_100136/actions.jsonl",
+      "frames": 101,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.02314844760683797,
+            0.18615256555675058,
+            0.02
+          ],
+          "target": [
+            0.040696035405747163,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009852049579048538,
+          "goal_source": "rgb",
+          "angle": 0.46364760900080615
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.026524330337695447,
+            -0.12418209203557415,
+            0.02
+          ],
+          "target": [
+            0.040696035405747163,
+            -0.059,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004895271570852699,
+          "goal_source": "rgb",
+          "angle": 0.0
+        }
+      ]
+    },
+    {
+      "seed": 100137,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100137/success.mp4",
+      "trace": "seed_100137/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.02901878654160614,
+            0.1702046912583339,
+            0.02
+          ],
+          "target": [
+            -0.046045549716757006,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010141174945598783,
+          "goal_source": "rgb",
+          "angle": 0.38050620757026454
+        },
+        {
+          "step": 55,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.0009645063857648655,
+            -0.1417846463210442,
+            0.02
+          ],
+          "target": [
+            -0.04335968967154631,
+            -0.05355357213266247,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004889026990684015,
+          "goal_source": "rgb",
+          "angle": 0.46364760900080615
+        }
+      ]
+    },
+    {
+      "seed": 100138,
+      "task": "TwoRobotStackCube-v1",
+      "success": false,
+      "steps": 100,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 92
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": false,
+        "cubeB_placed": true,
+        "success": false
+      },
+      "termination": "step_limit",
+      "video": "seed_100138/failure.mp4",
+      "trace": "seed_100138/actions.jsonl",
+      "frames": 101,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.003907954404182638,
+            0.11586726255157861,
+            0.02
+          ],
+          "target": [
+            0.03581217576640154,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009624489727072737,
+          "goal_source": "rgb",
+          "angle": 0.38050620757026454
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.01188008866894364,
+            -0.1317982853994467,
+            0.02
+          ],
+          "target": [
+            0.04192439595317084,
+            -0.0542266306618585,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004889849224823423,
+          "goal_source": "rgb",
+          "angle": -0.6747397684746805
+        }
+      ]
+    },
+    {
+      "seed": 100139,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100139/success.mp4",
+      "trace": "seed_100139/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.005063750509165918,
+            0.1212885360847194,
+            0.02
+          ],
+          "target": [
+            -0.03158686806661336,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009449765053013938,
+          "goal_source": "rgb",
+          "angle": 0.32175026095847725
+        },
+        {
+          "step": 55,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.010248036721382333,
+            -0.15010363347733666,
+            0.02
+          ],
+          "target": [
+            -0.030007843621758394,
+            -0.05311408175872912,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004889371941898471,
+          "goal_source": "rgb",
+          "angle": -0.7853981633974483
+        }
+      ]
+    },
+    {
+      "seed": 100140,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100140/success.mp4",
+      "trace": "seed_100140/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.014151539104786854,
+            0.11319288583853578,
+            0.02
+          ],
+          "target": [
+            -0.020873037473456486,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009105825147158355,
+          "goal_source": "rgb",
+          "angle": -0.6947375021999855
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.018808168870896078,
+            -0.18229450322013097,
+            0.02
+          ],
+          "target": [
+            -0.022115821868439314,
+            -0.05396765331307131,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004888097351349945,
+          "goal_source": "rgb",
+          "angle": 0.46364845671130883
+        }
+      ]
+    },
+    {
+      "seed": 100141,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100141/success.mp4",
+      "trace": "seed_100141/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.007776024589162973,
+            0.10394495787155819,
+            0.02
+          ],
+          "target": [
+            -0.04119382374182087,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00987825961546151,
+          "goal_source": "rgb",
+          "angle": -0.6107260360267057
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.007531853751457852,
+            -0.10877182675979509,
+            0.02
+          ],
+          "target": [
+            -0.04200878036056549,
+            -0.054330087352934715,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.000488566324116918,
+          "goal_source": "rgb",
+          "angle": -0.28079334083524543
+        }
+      ]
+    },
+    {
+      "seed": 100142,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100142/success.mp4",
+      "trace": "seed_100142/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.03258809301817072,
+            0.10322506887125374,
+            0.02
+          ],
+          "target": [
+            -0.025048303362872976,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00922307324514814,
+          "goal_source": "rgb",
+          "angle": -0.07677249359060045
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.01699965500885669,
+            -0.1329833691783092,
+            0.02
+          ],
+          "target": [
+            -0.024330751035595313,
+            -0.05579307292697239,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.000491132275000995,
+          "goal_source": "rgb",
+          "angle": 0.3217511412728
+        }
+      ]
+    },
+    {
+      "seed": 100143,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 87,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 79
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100143/success.mp4",
+      "trace": "seed_100143/actions.jsonl",
+      "frames": 88,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.042245556305589835,
+            0.1813251952747666,
+            0.02
+          ],
+          "target": [
+            -0.01521701230984816,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.008980857152479241,
+          "goal_source": "rgb",
+          "angle": -0.09966833293531874
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.00273557080552873,
+            -0.10620781412382461,
+            0.02
+          ],
+          "target": [
+            -0.014294959033019793,
+            -0.053873834678369655,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004913753444170277,
+          "goal_source": "rgb",
+          "angle": -0.09973859981229216
+        }
+      ]
+    },
+    {
+      "seed": 100144,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100144/success.mp4",
+      "trace": "seed_100144/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.0008865040382474514,
+            0.1803158191423991,
+            0.02
+          ],
+          "target": [
+            0.048706002746629694,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.010289559208444859,
+          "goal_source": "rgb",
+          "angle": 0.540419648414102
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.03941234179338063,
+            -0.1781037903061977,
+            0.02
+          ],
+          "target": [
+            0.025318678958709293,
+            -0.04099214688552933,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004887031547304461,
+          "goal_source": "rgb",
+          "angle": -0.38050637711236446
+        }
+      ]
+    },
+    {
+      "seed": 100145,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100145/success.mp4",
+      "trace": "seed_100145/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.01567343113325989,
+            0.10368598179924933,
+            0.02
+          ],
+          "target": [
+            -0.03428225603512425,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009560823673388483,
+          "goal_source": "rgb",
+          "angle": -0.46364682649880273
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.024113064373283283,
+            -0.12659343158710662,
+            0.02
+          ],
+          "target": [
+            -0.03358890286839448,
+            -0.05542453513522287,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004886463588161234,
+          "goal_source": "rgb",
+          "angle": -0.4636463374350508
+        }
+      ]
+    },
+    {
+      "seed": 100146,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100146/success.mp4",
+      "trace": "seed_100146/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.006040178008419295,
+            0.17373319367669243,
+            0.02
+          ],
+          "target": [
+            -0.00522633923416671,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00885632738023221,
+          "goal_source": "rgb",
+          "angle": 0.09966902017292778
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            0.04388577642350438,
+            -0.1256288884077816,
+            0.02
+          ],
+          "target": [
+            0.007353821333700671,
+            -0.053835953829143676,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004990259987880569,
+          "goal_source": "rgb",
+          "angle": 0.643500741111485
+        }
+      ]
+    },
+    {
+      "seed": 100147,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 89,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 81
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100147/success.mp4",
+      "trace": "seed_100147/actions.jsonl",
+      "frames": 90,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.03004907981291871,
+            0.16518135847499243,
+            0.02
+          ],
+          "target": [
+            0.04036537070903362,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009837016694273506,
+          "goal_source": "rgb",
+          "angle": -0.07677151295283702
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.022283762149759304,
+            -0.1907423782176279,
+            0.02
+          ],
+          "target": [
+            0.04551652277580455,
+            -0.0315961411788253,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004979417174283208,
+          "goal_source": "rgb",
+          "angle": 0.40489133079905004
+        }
+      ]
+    },
+    {
+      "seed": 100148,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100148/success.mp4",
+      "trace": "seed_100148/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            -0.005709146347752226,
+            0.1524439982513403,
+            0.02
+          ],
+          "target": [
+            0.02325137646250844,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.00917050613098935,
+          "goal_source": "rgb",
+          "angle": -0.540419500270584
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.017530181352655563,
+            -0.12391681046689464,
+            0.02
+          ],
+          "target": [
+            0.02261624230487374,
+            -0.05321254781333179,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004887276777986799,
+          "goal_source": "rgb",
+          "angle": -0.14189681618575545
+        }
+      ]
+    },
+    {
+      "seed": 100149,
+      "task": "TwoRobotStackCube-v1",
+      "success": true,
+      "steps": 88,
+      "limit": 100,
+      "steps_by_source": {
+        "smolvla": 8,
+        "rgb_ik": 80
+      },
+      "inferences": 2,
+      "terminal_predicates": {
+        "is_cubeA_grasped": false,
+        "is_cubeB_grasped": false,
+        "is_cubeA_on_cubeB": true,
+        "cubeB_placed": true,
+        "success": true
+      },
+      "termination": "task_success",
+      "video": "seed_100149/success.mp4",
+      "trace": "seed_100149/actions.jsonl",
+      "frames": 89,
+      "video_verified": true,
+      "targets": [
+        {
+          "step": 4,
+          "arm": "panda_wristcam-1",
+          "color": "green",
+          "detected": [
+            0.011503101851649569,
+            0.13750356842338324,
+            0.02
+          ],
+          "target": [
+            0.03422101389190945,
+            -0.059,
+            0.0205
+          ],
+          "max_waypoint_ik_error": 0.009555762162907076,
+          "goal_source": "rgb",
+          "angle": -0.6947379492225805
+        },
+        {
+          "step": 54,
+          "arm": "panda_wristcam-0",
+          "color": "blue",
+          "detected": [
+            -0.030332537400312186,
+            -0.15034054721114076,
+            0.02
+          ],
+          "target": [
+            0.034327753873424405,
+            -0.05338356960220417,
+            0.061
+          ],
+          "max_waypoint_ik_error": 0.0004887668603395678,
+          "goal_source": "rgb",
+          "angle": 0.7266423406817255
+        }
+      ]
+    }
+  ]
+}
