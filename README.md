@@ -46,7 +46,7 @@ All 300 trials ran on a workstation with a GTX 1650 Ti (4 GB). The shared dual-a
 
 ## Artifacts
 
-- [GitHub release](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0) contains 300 H.264 MP4 rollouts with a relative-path playlist, 300 per-step JSONL logs, the exact RGB-ranking LoRA and normalization metadata, and archive SHA-256 checksums.
+- [GitHub release](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0) contains 300 H.264 MP4 rollouts with a relative-path playlist, 300 per-step JSONL logs and archive SHA-256 checksums.
 - [Episode CSV](results/episodes.csv) indexes trials by task and seed and maps each row to its rollout and log inside the archives.
 - [Figures](figures/) include vector PDF and SVG files and 600 dpi PNGs. The plotting source reads the archived results directly. [Plotting script](analysis/plot_results.py)
 
@@ -57,4 +57,4 @@ python analysis/plot_results.py
 
 ## Citation and license
 
-Use the tagged release to reference this study artifact. The bibliography contains the original policy, simulation, benchmark, and statistical references. Repository code uses MIT. The released LoRA archive uses Apache-2.0. Upstream models and assets carry their original terms. [BibTeX](REFERENCES.bib) · [Repository license](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+Use the tagged release to reference this study artifact. The bibliography contains the original policy, simulation, benchmark, and statistical references. Repository code uses MIT. Upstream models and assets carry their original terms. [BibTeX](REFERENCES.bib) · [Repository license](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)

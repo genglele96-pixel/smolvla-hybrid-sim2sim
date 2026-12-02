@@ -45,9 +45,9 @@ For the CUDA policy environment on the GTX 1650 Ti, install a driver-compatible 
 
 ## Dual-Panda inference
 
-Download the pinned base model and its SmolVLM processor files, then extract the evaluated LoRA checkpoint so its directory contains `report.json` and `adapter/`. The adapter's SHA-256 is `826514c1e66230dd2e06453648143cb4d085ddce2ea3c01035aa800fa7196639`. [Study release and robotwin-rgb-lora.zip](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0) · [Base checkpoint](https://huggingface.co/lerobot/smolvla_base) · [Processor](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct)
+Download the pinned base model and its SmolVLM processor files. Exact evaluation requires the study LoRA checkpoint. Point the runner at a local copy containing `report.json` and `adapter/`. The adapter's SHA-256 is `826514c1e66230dd2e06453648143cb4d085ddce2ea3c01035aa800fa7196639`. [Base checkpoint](https://huggingface.co/lerobot/smolvla_base) · [Processor](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct)
 
-The dual-Panda adapter was trained on the official 50 clean Franka demonstrations for `blocks_ranking_rgb`, with 40 episodes used for training and 10 held out for offline validation. Training used 1,600 initial rank-16 LoRA updates and 1,200 further updates with color- and arm-specific language and sampling around grasp and release events. The release includes the evaluated adapter and the episode split in `report.json`. [RoboTwin Franka demonstration collection](https://huggingface.co/datasets/TianxingChen/RoboTwin2.0/tree/main/dataset/blocks_ranking_rgb)
+The dual-Panda adapter was trained on the official 50 clean Franka demonstrations for `blocks_ranking_rgb`, with 40 episodes used for training and 10 held out for offline validation. Training used 1,600 initial rank-16 LoRA updates and 1,200 further updates with color- and arm-specific language and sampling around grasp and release events. The checkpoint report records the per-episode training and offline validation split. [RoboTwin Franka demonstration collection](https://huggingface.co/datasets/TianxingChen/RoboTwin2.0/tree/main/dataset/blocks_ranking_rgb)
 
 ```bash
 mkdir -p checkpoints
@@ -56,12 +56,9 @@ hf download lerobot/smolvla_base --revision 5e8d12a6e2975b0e5e5fce7c8caf47c371d2
 hf download HuggingFaceTB/SmolVLM2-500M-Video-Instruct \
   --revision 4cde9d208e19519c36917aa170fffc7e381aa0ad \
   --include '*.json' '*.txt' --local-dir checkpoints/smolvla_base/processor
-curl -fL https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/download/v1.0.0/robotwin-rgb-lora.zip \
-  -o checkpoints/robotwin-rgb-lora.zip
-unzip checkpoints/robotwin-rgb-lora.zip -d checkpoints
 
 "$POLICY_PY" reproduce/serve_franka.py --base checkpoints/smolvla_base \
-  --checkpoint checkpoints/robotwin-rgb-lora --device cuda
+  --checkpoint "$STUDY_LORA" --device cuda
 ```
 
 Wait for `Ready`, then run the simulators in a second terminal. Use their default port 18241 or pass the service URL to each runner. With a Windows simulator and a WSL service, verify that `http://127.0.0.1:18241/health` is reachable from Windows via WSL localhost forwarding. The service inputs are three RGB images in head, left wrist, right wrist order, two 7-joint Panda vectors with one normalized gripper value per arm, and a subtask instruction. It returns four 16-value joint targets from an eight-target prediction. The command limiter holds the inactive arm and caps active joint changes at 0.16 rad per target.
