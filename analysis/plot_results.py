@@ -12,6 +12,7 @@ import matplotlib
 matplotlib.use("Agg")
 
 from matplotlib import pyplot as plt
+from matplotlib.lines import Line2D
 from matplotlib.patches import Rectangle
 
 
@@ -25,12 +26,16 @@ TASK_LABELS = {
     "blocks_ranking_rgb": "Rank blocks by color",
 }
 FRAMEWORK_COLORS = {
-    "RoboTwin": "#246A93",
-    "ManiSkill": "#157A60",
-    "VLABench": "#815282",
-    "MuJoCo": "#A25318",
+    "RoboTwin": "#408895",
+    "ManiSkill": "#3984A0",
+    "VLABench": "#9B6429",
+    "MuJoCo": "#A9563D",
 }
-INK = "#202A34"
+TASK_FILLS = ("#9ECDB9", "#69A8B0", "#83C4D6", "#519BB5", "#EFB96C", "#E49070")
+TASK_SHORT_LABELS = (
+    "Stack two\nblocks", "Rank by\nsize", "Stack on\ntarget", "Relay\npick", "Select\nfruit", "Rank by\ncolor",
+)
+INK = "#253038"
 MUTED = "#485762"
 GRID = "#DFE5EA"
 WILSON_NOTE = "Points show observed proportions. Whiskers show two-sided 95% Wilson intervals."
@@ -124,18 +129,58 @@ def interval(ax, position, successes, total, color):
 
 def task_success(summary):
     tasks = summary["tasks"]
-    fig = plt.figure(figsize=(7.4, 4.3))
-    heading(
-        fig, "Closed-loop task success",
-        f"SmolVLA with RGB localization and inverse kinematics · {summary['completed']} trials",
-    )
-    ax = fig.add_axes((0.26, 0.22, 0.58, 0.57))
-    task_rows(ax, tasks)
-    success_axis(ax)
-    for position, task in enumerate(tasks):
+    fig = plt.figure(figsize=(7.6, 4.55), facecolor="#FFFEFB")
+    fig.text(0.044, 0.95, "Closed-loop manipulation success", fontsize=17, weight="bold", va="top")
+    fig.text(0.044, 0.884, f"SmolVLA + RGB localization + IK  ·  {summary['completed']} trials",
+             fontsize=9.2, color=MUTED, va="top")
+
+    ax = fig.add_axes((0.108, 0.445, 0.852, 0.336), facecolor="none")
+    ax.set_title("a   Per-task success rate", loc="left", fontsize=10, weight="bold", pad=10)
+    ax.set(xlim=(-0.52, len(tasks) - 0.48), ylim=(0, 115), ylabel="Success rate (%)")
+    ax.set_yticks((0, 25, 50, 75, 100))
+    ax.tick_params(axis="y", length=2.7, labelsize=8)
+    ax.set_xticks([])
+    ax.yaxis.grid(color=GRID, linewidth=0.65)
+    ax.set_axisbelow(True)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+
+    sheet = fig.add_axes((0.108, 0.112, 0.852, 0.165), facecolor="none")
+    sheet.set(xlim=ax.get_xlim(), ylim=(-5.1, 1.05))
+    sheet.set_title("b   Individual trials", loc="left", fontsize=10, weight="bold", pad=3)
+    sheet.axis("off")
+
+    for position, (task, fill, label) in enumerate(zip(tasks, TASK_FILLS, TASK_SHORT_LABELS, strict=True)):
         successes, total = counts(task["trials"])
-        interval(ax, position, successes, total, FRAMEWORK_COLORS[task["framework"]])
-    note(fig, WILSON_NOTE)
+        observed, lower, upper = (100 * value for value in wilson(successes, total))
+        ax.bar(position, observed, width=0.60, color=fill, edgecolor=INK, linewidth=0.65)
+        ax.errorbar(position, observed, yerr=[[observed - lower], [upper - observed]],
+                    color=INK, fmt="none", elinewidth=1.15, capsize=3.2, capthick=1.0)
+        ax.text(position, upper + 2.5, f"{observed:g}%", ha="center", va="bottom",
+                fontsize=10, weight="bold")
+        ax.text(position, -0.068, label, transform=ax.get_xaxis_transform(),
+                ha="center", va="top", fontsize=9.2, weight="bold", linespacing=1.04)
+        ax.text(position, -0.274, task["framework"], transform=ax.get_xaxis_transform(),
+                ha="center", va="top", fontsize=8, color=MUTED)
+
+        trials = sorted(task["trials"], key=lambda trial: trial["seed"])
+        for outcome, marker, color in ((True, "o", FRAMEWORK_COLORS[task["framework"]]),
+                                       (False, "x", "#6D7276")):
+            sites = [divmod(index, 10) for index, trial in enumerate(trials) if trial["success"] == outcome]
+            sheet.scatter([position + (column - 4.5) * 0.073 for _, column in sites],
+                          [-row for row, _ in sites], s=9, marker=marker, color=color,
+                          linewidths=0.8)
+        sheet.text(position, -4.70, f"{successes}/{total}", ha="center", va="top",
+                   fontsize=8.5, weight="bold")
+
+    sheet.legend(
+        handles=(Line2D([], [], color="#408895", marker="o", linestyle="none", label="Success", markersize=3.7),
+                 Line2D([], [], color="#6D7276", marker="x", linestyle="none", label="Failure", markersize=4.3)),
+        loc="lower right", bbox_to_anchor=(1, 0.99), ncols=2, frameon=False,
+        fontsize=8, handletextpad=0.2, borderaxespad=0,
+    )
+    fig.text(0.108, 0.030, "Whiskers show 95% Wilson intervals. Each symbol represents one episode.",
+             fontsize=8, color=MUTED, va="bottom")
     return fig
 
 
@@ -185,7 +230,7 @@ def paired_rgb(task):
     for row, robotwin_success in enumerate((True, False)):
         for col, mujoco_success in enumerate((True, False)):
             count = pairs[robotwin_success, mujoco_success]
-            shade = plt.cm.Blues(0.09 + 0.81 * count / total)
+            shade = plt.cm.BuGn(0.09 + 0.81 * count / total)
             matrix.add_patch(Rectangle((col - 0.5, row - 0.5), 1, 1, facecolor=shade, edgecolor="white"))
             matrix.text(
                 col, row, str(count), ha="center", va="center", fontsize=16,
@@ -219,8 +264,8 @@ def control_attribution(summary):
     ax.set_axisbelow(True)
 
     sources = (
-        ("model", "SmolVLA actions", "#246A93", "white"),
-        ("assist", "Assisted actions", "#CDD9E0", INK),
+        ("model", "SmolVLA actions", "#408895", "white"),
+        ("assist", "Assisted actions", "#DAE7E0", INK),
     )
     for position, task in enumerate(tasks):
         source_counts = Counter()

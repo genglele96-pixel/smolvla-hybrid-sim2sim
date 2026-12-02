@@ -1,6 +1,6 @@
 # 跨仿真平台的 SmolVLA 混合控制评测
 
-[English](README.md) · [任务与闭环录像](#任务与闭环录像) · [复现步骤](reproduce/README.md) · [逐局数据](results/episodes.csv) · [视频与日志下载](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0)
+[English](README.md) · [任务与闭环录像](#任务与闭环录像) · [评测结果](#评测结果) · [复现步骤](reproduce/README.md) · [逐局数据](results/episodes.csv) · [视频与日志下载](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0)
 
 本研究在 RoboTwin、ManiSkill、VLABench 和自建 MuJoCo 场景中评测 SmolVLA、RGB 定位与逆运动学（IK）组成的混合控制器。六项桌面操作各运行 50 局，每局记录环境成功判定、控制步数、动作来源和仿真视频。RGB 排序另用相同的 50 组方块初态进行 RoboTwin–MuJoCo 配对比较。
 
@@ -73,7 +73,9 @@
 
 ## 评测结果
 
-![六项任务成功率及 95% Wilson 区间](figures/task_success.png)
+![六项任务的成功率、95% Wilson 区间与全部 300 局结果](figures/task_success.png)
+
+**图 1　六项闭环任务的成功率。** 每项任务 50 局。柱高为成功率，误差线为二项模型下的 95% Wilson 区间。下方每个符号对应一局，按场景种子从左到右、从上到下排列。VLABench 使用 Track 1 的 50 个固定水果场景。配色与竖向排版参考 RoboTwin 2.0 论文图 9。[RoboTwin 2.0 论文](https://arxiv.org/pdf/2506.18088#page=8) · [PDF](figures/task_success.pdf) · [SVG](figures/task_success.svg)
 
 | 平台与任务 | 成功率 | 平均控制步数 |
 | --- | ---: | ---: |
@@ -84,8 +86,37 @@
 | VLABench 选水果 | 15/50（30%） | 388.92 |
 | MuJoCo 红绿蓝排序 | 49/50（98%） | 323.84 |
 
-- **配对迁移。** 同一批初态中，44 局两边均成功，5 局仅 MuJoCo 成功，1 局仅 RoboTwin 成功。两套环境共用方块初始位置、尺寸、朝向和成功判定阈值，其渲染、动力学和底层控制各自实现。[配对结果](figures/paired_rgb.pdf)
-- **水果类别。** 香蕉成功 12/13、梨 3/11、橙子 0/13、苹果 0/13。为 50 局评测中的苹果场景加入了红色轮廓定位。所有 35 个失败场景均达到 500 步上限。[分类结果](figures/fruit_success.pdf)
-- **动作来源。** 统计的是整套混合控制器。RoboTwin 和 MuJoCo 读取仿真物体位姿进行阶段判断，ManiSkill 接力读取相机不可见的空中目标坐标，VLABench 使用盘子标注和单臂专用权重。步数依各平台控制周期定义，日志逐步记录了模型与辅助动作。[动作来源](figures/control_attribution.pdf)
+### 回合终止步数
 
-评测使用 GTX 1650 Ti 4 GB 工作站，RoboTwin 采用 Windows SAPIEN 普通渲染。图表均提供矢量 PDF、SVG 和 600 dpi PNG，成功率附 95% Wilson 区间。发布包包含全部成功和失败视频和逐步日志。 [图表目录](figures/) · [结果 JSON](results/summary.json) · [学术引用](REFERENCES.bib)
+![六项任务的逐局控制步数箱线图，按成功和失败分组](figures/episode_steps.png)
+
+**图 2　成功与失败回合的终止步数。** 每个点对应一局，箱体表示中位数和四分位距，须线采用 1.5 倍四分位距规则。各任务有各自的控制周期和步数上限。大小排序的 37 个失败回合均达到 1,200 步，水果选择的 35 个失败回合均达到 500 步。[PDF](figures/episode_steps.pdf) · [SVG](figures/episode_steps.svg) · [逐局数据](results/episodes.csv)
+
+### 红绿蓝排序配对评测
+
+![相同 50 组初态下 RoboTwin 和 MuJoCo 的配对结果矩阵](figures/paired_rgb.png)
+
+**图 3　相同初态下的跨仿真器结果。** 两套环境共用 50 组方块初始位置、尺寸、朝向和成功判定阈值。44 局两边均成功，5 局仅 MuJoCo 成功，1 局仅 RoboTwin 成功。[PDF](figures/paired_rgb.pdf) · [SVG](figures/paired_rgb.svg) · [配对初态](results/robotwin_rgb_reference.json)
+
+### 大小排序终态诊断
+
+![RoboTwin 按大小排序的终态间距散点图和各项判据的未满足次数](figures/size_diagnostics.png)
+
+**图 4　RoboTwin 大小排序终态判据。** 每个点对应一局。阴影区表示沿行最大间距小于 13 cm 且横向最大偏差小于 3 cm。50 局中有 30 局同时超出两项限制，13 局落入阴影区并满足完整任务判据。同一局可以有多项判据未满足。[PDF](figures/size_diagnostics.pdf) · [SVG](figures/size_diagnostics.svg) · [终态数据](results/blocks_ranking_size.json)
+
+<details>
+<summary>展开水果类别与控制动作来源图</summary>
+
+![VLABench 按水果类别统计的成功率及 95% Wilson 区间](figures/fruit_success.png)
+
+**图 5　各水果类别的成功率。** 香蕉 12/13、梨 3/11、橙子 0/13、苹果 0/13。苹果场景使用红色轮廓定位。[PDF](figures/fruit_success.pdf) · [SVG](figures/fruit_success.svg) · [逐局结果](results/select_fruit.json)
+
+![各任务中 SmolVLA 动作与辅助动作的步数比例](figures/control_attribution.png)
+
+**图 6　控制动作来源。** 每项任务汇总 50 局中的全部控制步，显示 SmolVLA 和辅助动作的步数比例。[PDF](figures/control_attribution.pdf) · [SVG](figures/control_attribution.svg)
+
+</details>
+
+RoboTwin 和 MuJoCo 读取仿真物体位姿进行阶段判断。ManiSkill 接力读取相机不可见的空中目标坐标。VLABench 使用盘子标注和单臂专用权重。日志逐步记录了模型与辅助动作。
+
+评测使用 GTX 1650 Ti 4 GB 工作站，RoboTwin 采用 Windows SAPIEN 普通渲染。图表提供矢量 PDF、SVG 和 600 dpi PNG，可从逐局数据复现。发布包包含全部成功和失败视频和逐步日志。[图表目录](figures/) · [绘图命令](README.md#artifacts) · [结果 JSON](results/summary.json) · [学术引用](REFERENCES.bib)

@@ -1,6 +1,6 @@
 # Hybrid SmolVLA Control Across Robot Simulators
 
-[中文版](README.zh-CN.md) · [Task rollouts](#task-rollouts) · [Reproduction](reproduce/README.md) · [Data](results/episodes.csv) · [Release artifacts](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0)
+[中文版](README.zh-CN.md) · [Task rollouts](#task-rollouts) · [Results](#results) · [Reproduction](reproduce/README.md) · [Data](results/episodes.csv) · [Release artifacts](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0)
 
 We evaluate a hybrid controller that combines **SmolVLA, calibrated RGB localization, and inverse kinematics (IK)** on six tabletop manipulation tasks. The study comprises 300 closed-loop trials across RoboTwin, ManiSkill, VLABench, and a custom MuJoCo environment. A matched set of 50 RGB block-ranking layouts supports a RoboTwin–MuJoCo sim-to-sim comparison. Each trial records its terminal score, control steps, action sources, and rollout video.
 
@@ -73,9 +73,9 @@ Arrange the cubes from left to right in red, green, and blue order. The custom s
 
 ## Results
 
-![Success rates on six tasks, with 95% Wilson intervals](figures/task_success.png)
+![Per-task success rates with 95% Wilson intervals above the outcomes of all 300 individual trials](figures/task_success.png)
 
-**Figure 1.** Success fractions and 95% Wilson score intervals for 50 trials per task. VLABench uses the 50 fixed Track 1 fruit scenes. The intervals summarize finite-sample uncertainty under a binomial model. The tasks have distinct scene distributions, controllers, and success criteria. [PDF](figures/task_success.pdf) · [SVG](figures/task_success.svg)
+**Figure 1. Closed-loop success across six tasks.** Bars show success rates for 50 trials per task. Whiskers show 95% Wilson score intervals under a binomial model. The lower panel shows one outcome per trial, ordered by scene seed from left to right and top to bottom within each task. VLABench uses the 50 fixed Track 1 fruit scenes. The palette and vertical layout draw on RoboTwin 2.0 Figure 9. [RoboTwin 2.0 paper](https://arxiv.org/pdf/2506.18088#page=8) · [PDF](figures/task_success.pdf) · [SVG](figures/task_success.svg)
 
 | Simulator | Task | Successful / evaluated | Mean control steps | SmolVLA / assisted steps |
 | --- | --- | ---: | ---: | ---: |
@@ -86,17 +86,44 @@ Arrange the cubes from left to right in red, green, and blue order. The custom s
 | VLABench | Select Fruit | 15/50 (30%) | 388.92 | 3,825 / 15,621 |
 | MuJoCo | Blocks Ranking RGB | 49/50 (98%) | 323.84 | 10,465 / 5,727 |
 
-Means include all completed trials. A control step follows the simulator-specific command interval and differs from a physics substep. Action attribution counts commands applied to the simulator. Successful manipulation can depend on a short sequence of assisted actions. [Action attribution figure](figures/control_attribution.pdf) · [Full JSON](results/summary.json)
+Means include all completed trials. A control step follows the simulator-specific command interval and differs from a physics substep. Action attribution counts commands applied to the simulator. Successful manipulation can depend on a short sequence of assisted actions. [Full JSON](results/summary.json)
+
+### Steps to termination
+
+![Six box-and-point plots showing each trial's control steps to termination by task and outcome](figures/episode_steps.png)
+
+**Figure 2. Steps to termination by task and outcome.** Each point represents one trial. Boxes show the median and interquartile range. Whiskers use the 1.5 × IQR rule. Each panel uses its own control interval and step limit. All 37 unsuccessful size-ranking trials reached 1,200 steps, and all 35 unsuccessful fruit trials reached 500 steps. [PDF](figures/episode_steps.pdf) · [SVG](figures/episode_steps.svg) · [Episode data](results/episodes.csv)
 
 ### Paired RGB ranking
 
-The two simulators share the 50 recorded block layouts, including centers, sizes, and yaw, and apply the same geometric terminal criteria. The historical RoboTwin batch achieved 45/50 and the MuJoCo experiment achieved 49/50. Both passed on 44 layouts. Five passed only in MuJoCo, and one passed only in RoboTwin. Simulators differ in rendering, contact dynamics, and low-level motion execution. The comparison measures transfer of a hybrid controller with simulator-specific adaptations. The RoboTwin reference batch is additional to the 300 trials in the main table. [Paired figure](figures/paired_rgb.pdf) · [Reference layouts](results/robotwin_rgb_reference.json)
+The two simulators share the 50 recorded block layouts, including centers, sizes, and yaw, and apply the same geometric terminal criteria. Simulators differ in rendering, contact dynamics, and low-level motion execution. The comparison measures transfer of a hybrid controller with simulator-specific adaptations. The RoboTwin reference batch is additional to the 300 trials in the main table.
+
+![Paired outcomes across 50 layouts, with 44 successes in both simulators and six discordant pairs](figures/paired_rgb.png)
+
+**Figure 3. RGB block ranking on matched layouts.** Both simulators passed on 44 layouts. Five passed only in MuJoCo, and one passed only in RoboTwin. The marginal rates were 45/50 for RoboTwin and 49/50 for MuJoCo. [PDF](figures/paired_rgb.pdf) · [SVG](figures/paired_rgb.svg) · [Reference layouts](results/robotwin_rgb_reference.json)
 
 ### Failure patterns
 
-- **RoboTwin size ranking.** All 37 failures reached 1,200 control steps. Twenty-six recorded at least one RGB localization error during recovery. At the terminal step, 34 exceeded the lateral alignment tolerance and 33 exceeded the adjacent spacing limit. [Trial details](results/blocks_ranking_size.json)
+![Scatter plot of terminal block gaps with 13 cm and 3 cm thresholds, plus counts of unmet criteria](figures/size_diagnostics.png)
+
+**Figure 4. Terminal criteria in RoboTwin size ranking.** Each point represents one trial. The shaded region requires the maximum along-row gap to be below 13 cm and the maximum across-row gap to be below 3 cm. Thirty trials violated both limits, and 13 met both limits and passed the full task predicate. Individual trials can violate multiple criteria. [PDF](figures/size_diagnostics.pdf) · [SVG](figures/size_diagnostics.svg) · [Trial details](results/blocks_ranking_size.json)
+
+- **RoboTwin size ranking.** Twenty-six of the 37 failures recorded at least one RGB localization error during recovery. [Trial details](results/blocks_ranking_size.json)
 - **ManiSkill stacking.** Five failed trials missed the base cube's target region and five failed the stacking predicate. These sets overlap. [Trial details](results/TwoRobotStackCube-v1.json)
-- **VLABench fruit selection.** The controller succeeded on 12/13 banana, 3/11 pear, 0/13 orange, and 0/13 apple cases. All 35 failures reached the 500-step limit. [Fruit figure](figures/fruit_success.pdf) · [Trial details](results/select_fruit.json)
+- **VLABench fruit selection.** The controller succeeded on 12/13 banana, 3/11 pear, 0/13 orange, and 0/13 apple cases. [Trial details](results/select_fruit.json)
+
+<details>
+<summary>Fruit categories and action sources</summary>
+
+![VLABench success rates by fruit with 95% Wilson intervals](figures/fruit_success.png)
+
+**Figure 5. Fruit selection by target.** Whiskers show 95% Wilson score intervals by fruit. [PDF](figures/fruit_success.pdf) · [SVG](figures/fruit_success.svg)
+
+![Shares of applied SmolVLA commands and assisted commands for each task](figures/control_attribution.png)
+
+**Figure 6. Action sources.** Bars show SmolVLA and assisted control steps as fractions of the logged steps pooled across all 50 trials of each task. [PDF](figures/control_attribution.pdf) · [SVG](figures/control_attribution.svg)
+
+</details>
 
 ## Protocol
 
@@ -115,11 +142,13 @@ All 300 trials ran on a workstation with a GTX 1650 Ti (4 GB). The shared dual-a
 
 - [GitHub release](https://github.com/genglele96-pixel/smolvla-hybrid-sim2sim/releases/tag/v1.0.0) contains 300 H.264 MP4 rollouts with a relative-path playlist, 300 per-step JSONL logs and archive SHA-256 checksums.
 - [Episode CSV](results/episodes.csv) indexes trials by task and seed and maps each row to its rollout and log inside the archives.
-- [Figures](figures/) include vector PDF and SVG files and 600 dpi PNGs. The plotting source reads the archived results directly. [Plotting script](analysis/plot_results.py)
+- The [figures directory](figures/) contains vector PDFs and SVGs and 600 dpi PNGs. The plotting scripts read the archived results directly. [Summary plots](analysis/plot_results.py) · [Episode steps](analysis/plot_episode_steps.py) · [Size ranking diagnostics](analysis/plot_size_diagnostics.py)
 
 ```sh
 python -m pip install -r analysis/requirements.txt
 python analysis/plot_results.py
+python analysis/plot_episode_steps.py
+python analysis/plot_size_diagnostics.py
 ```
 
 ## Citation and license
